@@ -9,6 +9,11 @@
         "name": "Card Movember Moustache",
         "description": "A fake moustache for Movember"
     },
+    "4384538": {
+        "shortname": "pie.apple",
+        "name": "Apple Pie",
+        "description": "A delicious apple pie, always too hot. Provides a boost to hunger, health and hydration. Gives better night vision, including tree markings and ore hotspots, for a short time."
+    },
     "14241751": {
         "shortname": "arrow.fire",
         "name": "Fire Arrow",
@@ -22,7 +27,7 @@
     "20489901": {
         "shortname": "twitchsunglasses",
         "name": "Purple Sunglasses",
-        "description": "Sunglasses - Gained from Rust's first Twitch drop event."
+        "description": "Sunglasses - Gained from Rust's first Twitch drop."
     },
     "21402876": {
         "shortname": "burlap.gloves.new",
@@ -57,7 +62,7 @@
     "39600618": {
         "shortname": "microphonestand",
         "name": "Microphone Stand",
-        "description": "A powered microphone that lets you broadcast your voice. Press [+reload] to change voice mode between high and low pitch."
+        "description": "A powered microphone that lets you broadcast your voice. Press [+attack2] to change voice mode between high and low pitch."
     },
     "42535890": {
         "shortname": "sign.neon.125x215.animated",
@@ -69,10 +74,20 @@
         "name": "Incendiary Pistol Bullet",
         "description": "Slower moving ammunition that deals fire damage. There's a small chance it will start a fire."
     },
+    "54265286": {
+        "shortname": "pie.crocodile",
+        "name": "Crocodile Pie",
+        "description": "A pie made from crocodile meat, may cause a reptile dysfunction. Boosts hunger, health and hydration. Gives better night vision, including tree markings and ore hotspots, for a short time."
+    },
+    "54436981": {
+        "shortname": "electric.fairylights",
+        "name": "Fairy Lights",
+        "description": "A wire of small fairy bulbs, can be deployed point by point to light up your base."
+    },
     "60528587": {
         "shortname": "horse.armor.roadsign",
         "name": "Roadsign Horse Armor",
-        "description": "A set of roadsign armor for a horse"
+        "description": "A full body armor for a horse. Provides strong protection for you and your steed, at the cost of greatly reduced movement speed."
     },
     "62577426": {
         "shortname": "photo",
@@ -99,6 +114,11 @@
         "name": "Yellow ID Tag",
         "description": "Yellow ID Tag"
     },
+    "82772055": {
+        "shortname": "horse",
+        "name": "Horse",
+        "description": "Horse"
+    },
     "86840834": {
         "shortname": "hazmatsuit_scientist_nvgm",
         "name": "NVGM Scientist Suit",
@@ -108,6 +128,11 @@
         "shortname": "metalpipe",
         "name": "Metal Pipe",
         "description": "Metal Pipe."
+    },
+    "97903330": {
+        "shortname": "purecraftingtea_quality",
+        "name": "Pure Crafting Quality Tea",
+        "description": "A pure crafting tea. provides hydration and increases the chances of a higher quality crafting outcome for a short time."
     },
     "98508942": {
         "shortname": "sign.pictureframe.xxl",
@@ -119,6 +144,11 @@
         "name": "High External Wooden Wall",
         "description": "A high wooden wall used to keep people off your property."
     },
+    "104856514": {
+        "shortname": "electric.bulbstringlights",
+        "name": "Bulb String Lights",
+        "description": "A string of glowing bulbs, can be deployed point by point to light up your base."
+    },
     "106959911": {
         "shortname": "frankensteins.monster.01.legs",
         "name": "Light Frankenstein Legs",
@@ -128,6 +158,11 @@
         "shortname": "metal.facemask.icemask",
         "name": "Ice Metal Facemask",
         "description": "A protective facemask which provides the user with excellent head protection from all forms of attacks."
+    },
+    "120820987": {
+        "shortname": "pie.chicken",
+        "name": "Chicken Pie",
+        "description": "Just like mom used to make. Provides a boost to hunger, health and hydration. Increases the chance of better genes from crops for short time."
     },
     "121049755": {
         "shortname": "sign.pictureframe.tall",
@@ -147,7 +182,12 @@
     "143803535": {
         "shortname": "grenade.f1",
         "name": "F1 Grenade",
-        "description": "Reliable explosive device."
+        "description": "A reliable military grenade that can be thrown a short distance. Deadly at close range on detonation."
+    },
+    "158303804": {
+        "shortname": "knife.bone.obsidian",
+        "name": "Obsidian Bone Knife",
+        "description": "Melee weapon crafted from obsidian. Good for harvesting carcases."
     },
     "170758448": {
         "shortname": "vehicle.1mod.cockpit.with.engine",
@@ -161,8 +201,8 @@
     },
     "174866732": {
         "shortname": "weapon.mod.8x.scope",
-        "name": "16x Zoom Scope",
-        "description": "A large 16x zoom scope."
+        "name": "Variable Zoom Scope",
+        "description": "A large military-grade scope that can be configured from 4x zoom to 16x zoom."
     },
     "176787552": {
         "shortname": "riflebody",
@@ -179,6 +219,11 @@
         "name": "Pink ID Tag",
         "description": "Pink ID Tag"
     },
+    "184516676": {
+        "shortname": "beehive",
+        "name": "Beehive",
+        "description": "Hand made beehive, place a nucleus inside to raise your own bees and produce honeycomb. Happy bees will make honeycomb more quickly."
+    },
     "185586769": {
         "shortname": "innertube.horse",
         "name": "Inner Tube",
@@ -192,17 +237,22 @@
     "192249897": {
         "shortname": "rockingchair.rockingchair3",
         "name": "Green",
-        "description": ""
+        "description": "A rocking chair that responds to your input. Don't fire whilst seated."
     },
     "196700171": {
         "shortname": "attire.hide.vest",
         "name": "Hide Vest",
-        "description": "A Vest made from the hide of an animal."
+        "description": "Simple hide vest, made with common materials. Basic all-round protection."
+    },
+    "196784377": {
+        "shortname": "improvised.shield",
+        "name": "Improvised Shield",
+        "description": "A makeshift metal shield, sturdy but only protects a small area. Usable with single handed weapons and tools."
     },
     "198438816": {
         "shortname": "vending.machine",
         "name": "Vending Machine",
-        "description": "Trade your goods with other players safely by creating sell and buy orders.  \r\n\r\nIf a raider gains access to the rear panel, they will have free reign over all of your goodies. Keep it safe."
+        "description": "Trade your goods with other players safely by creating sell and buy orders.  \n\nIf a raider gains access to the rear panel, they will have free reign over all of your goodies. Keep it safe."
     },
     "200773292": {
         "shortname": "hammer",
@@ -224,6 +274,11 @@
         "name": "Head Bag",
         "description": "A sack containing the head of a defeated foe. Can be added to trophies."
     },
+    "210787554": {
+        "shortname": "iotable",
+        "name": "Engineering Workbench",
+        "description": "This allows you to craft and unlock electrical, water and industrial items"
+    },
     "215754713": {
         "shortname": "arrow.bone",
         "name": "Bone Arrow",
@@ -232,7 +287,7 @@
     "223891266": {
         "shortname": "tshirt",
         "name": "T-Shirt",
-        "description": "A t-shirt with very short sleeves."
+        "description": "A tshirt, simple undergarment. Good protection from damage and the elements."
     },
     "236677901": {
         "shortname": "lumberjack.pickaxe",
@@ -242,7 +297,7 @@
     "237239288": {
         "shortname": "pants",
         "name": "Pants",
-        "description": "Pants."
+        "description": "A pair of pants, highly capable undergarment for your legs. Great all round protection from damage and the elements."
     },
     "240752557": {
         "shortname": "gunrack_tall.horizontal",
@@ -259,10 +314,15 @@
         "name": "Frontier Mirror Large",
         "description": "A large wooden frontier themed mirror"
     },
+    "248643189": {
+        "shortname": "bigcatmeat.spoiled",
+        "name": "Spoiled Big Cat Meat",
+        "description": "Spoiled Big Cat Meat. Consuming will damage your health."
+    },
     "254522515": {
         "shortname": "largemedkit",
         "name": "Large Medkit",
-        "description": "A large medkit."
+        "description": "A large medkit that heals you to max health over time and stops any bleeding instantly.\n\nGuarantees 100% recovery from the wounded state if placed in your toolbar."
     },
     "261913429": {
         "shortname": "firework.volcano",
@@ -272,7 +332,7 @@
     "263834859": {
         "shortname": "scraptea",
         "name": "Basic Scrap Tea",
-        "description": "A tea that increases the amount of scrap you receive from barrels."
+        "description": "A basic scrap tea, temporarily increases the amount of scrap you receive from barrels a small amount."
     },
     "268565518": {
         "shortname": "vehicle.1mod.storage",
@@ -282,7 +342,7 @@
     "271048478": {
         "shortname": "hat.ratmask",
         "name": "Rat Mask",
-        "description": "A Beautifully crafted bronze and gold Rat mask to celebrate the 2020 Lunar New Year"
+        "description": "A Beautifully crafted bronze and gold Rat mask to celebrate the 2020 Lunar New Year. This item replaces the wolf headdress."
     },
     "273172220": {
         "shortname": "fun.trumpet",
@@ -298,6 +358,11 @@
         "shortname": "halloween.mummysuit",
         "name": "Mummy Suit",
         "description": "A mummy suit"
+    },
+    "281099360": {
+        "shortname": "bread.loaf",
+        "name": "Bread Loaf",
+        "description": "A loaf of bread, eating it provides a boost to health, hunger and hydration. Feeding to a horse will provide a boost to its digestion and dung production for a short time."
     },
     "282103175": {
         "shortname": "giantlollipops",
@@ -317,7 +382,7 @@
     "296519935": {
         "shortname": "diving.fins",
         "name": "Diving Fins",
-        "description": "Diving Fins which greatly increase underwater movement"
+        "description": "Diving Fins. Significantly boosts your speed underwater but greatly reduces mobility on land."
     },
     "301063058": {
         "shortname": "wantedposter.wantedposter2",
@@ -329,10 +394,20 @@
         "name": "Flare",
         "description": "Light up the night sky with this brand new red flare!"
     },
+    "309017792": {
+        "shortname": "pie.bigcat",
+        "name": "Big Cat Pie",
+        "description": "A pie made from jungle cat meat, purrfect temperature. Boosts hunger, health and hydration. Shows nearby animal tracks for a short time."
+    },
     "317398316": {
         "shortname": "metal.refined",
         "name": "High Quality Metal",
         "description": "High quality metal suitable for armor and weapons construction."
+    },
+    "320438357": {
+        "shortname": "pie.hunters",
+        "name": "Hunters Pie",
+        "description": "Tasty hunters pie, made with real deer. Provides a boost to hunger, health and hydration. Reduces bleeding for a short time."
     },
     "340210699": {
         "shortname": "frontiermirror.small",
@@ -369,6 +444,11 @@
         "name": "Shotgun Trap",
         "description": "A shotgun trap triggered by movement, place near doorways and load with handmade shells."
     },
+    "355877490": {
+        "shortname": "minigunammopack",
+        "name": "Minigun Ammo Pack",
+        "description": "A backpack designed to store ammunition for a minigun."
+    },
     "359723196": {
         "shortname": "arcade.machine.chippy",
         "name": "Chippy Arcade Game",
@@ -379,15 +459,45 @@
         "name": "Hose Tool",
         "description": "A tool used to make fluid connections between objects. Aim at an object and click on an input/output handle, then click on another object's input/output handle to form a connection."
     },
+    "368008432": {
+        "shortname": "craftingtea_quality",
+        "name": "Basic Crafting Quality Tea",
+        "description": "A basic crafting tea. provides hydration and increases the chances of a higher quality crafting outcome for a short time."
+    },
+    "375473148": {
+        "shortname": "scraptransportheli",
+        "name": "Scrap Transport Helicopter",
+        "description": null
+    },
+    "377750553": {
+        "shortname": "pureharvestingtea",
+        "name": "Pure Harvesting Tea",
+        "description": "A pure harvesting tea, provides hydration and temporarily increases the amount of resources you receive from harvesting corpses a large amount."
+    },
+    "385099196": {
+        "shortname": "4module car chassis",
+        "name": "4 Module Car Chassis",
+        "description": "4 Module Car Chassis"
+    },
     "390728933": {
         "shortname": "clone.yellow.berry",
         "name": "Yellow Berry Clone",
         "description": "A clipping of a Yellow Berry Plant."
     },
+    "392828520": {
+        "shortname": "crocodilemeat.cooked",
+        "name": "Cooked Crocodile Meat",
+        "description": "Delicious Crocodile Meat, Eating it will restore some health, hunger, and thirst."
+    },
+    "405904531": {
+        "shortname": "ball",
+        "name": "Soccer Ball",
+        "description": "Soccer Ball"
+    },
     "418081930": {
         "shortname": "wood.armor.jacket",
         "name": "Wood Chestplate",
-        "description": "A shoddy piece of body armor made from Wood and rope."
+        "description": "A shoddy piece of body armor made from simple materials, provides some basic protection from melee and ranged attacks."
     },
     "442289265": {
         "shortname": "weapon.mod.holosight",
@@ -397,7 +507,7 @@
     "442886268": {
         "shortname": "rocket.launcher",
         "name": "Rocket Launcher",
-        "description": "Shoots rockets slightly farther than North Korea."
+        "description": "Unmatched craftsmanship meets devastating firepower."
     },
     "443432036": {
         "shortname": "fluid.switch",
@@ -418,6 +528,11 @@
         "shortname": "hazmatsuittwitch",
         "name": "Twitch Rivals Hazmat Suit",
         "description": "A purple hazmat suit made from radiation resistant rubber."
+    },
+    "472505338": {
+        "shortname": "rifle.ak.med",
+        "name": "Medieval AR",
+        "description": "Medieval themed high damage machine rifle."
     },
     "476066818": {
         "shortname": "cassette",
@@ -449,20 +564,45 @@
         "name": "RAND Switch",
         "description": "This switch will allow passthrough based on a random number. Each time the SET input receives power it will roll true or false to allow passthrough"
     },
+    "494161326": {
+        "shortname": "rocket.launcher.rpg7",
+        "name": "RPG Launcher",
+        "description": "Unmatched craftsmanship meets devastating firepower."
+    },
+    "504109620": {
+        "shortname": "sculpture.ice",
+        "name": "Ice Sculpture",
+        "description": "An block of ice you can sculpt."
+    },
+    "507284030": {
+        "shortname": "cocoknight.armor.pants",
+        "name": "Coconut Armor Pants",
+        "description": "A shoddy piece of leg armor made from coconut and plants, provides some basic protection from melee and ranged attacks."
+    },
     "524678627": {
         "shortname": "scraptea.advanced",
         "name": "Advanced Scrap Tea",
-        "description": "A tea that increases the amount of scrap you receive from barrels."
+        "description": "An advanced scrap tea, temporarily increases the amount of scrap you receive from barrels a moderate amount."
     },
     "528668503": {
         "shortname": "flameturret",
         "name": "Flame Turret",
         "description": "Automated Flame turret. Requires Low Grade Fuel. Sprays flames when triggered."
     },
+    "537946062": {
+        "shortname": "pilot.hazmat.box.wooden",
+        "name": "Flight Recorder Box",
+        "description": "Keep your things in this Flight Recorder box. Stores up to 18 items."
+    },
+    "547862680": {
+        "shortname": "knighttorso.armour",
+        "name": "Knights armour cuirass",
+        "description": "A well made collection of scrap metal formed into a knights armour."
+    },
     "550753330": {
         "shortname": "ammo.snowballgun",
-        "name": "",
-        "description": ""
+        "name": "Snowball Gun Ammo",
+        "description": null
     },
     "553270375": {
         "shortname": "electric.battery.rechargable.large",
@@ -473,6 +613,11 @@
         "shortname": "skull_fire_pit",
         "name": "Skull Fire Pit",
         "description": "Enjoy burning your enemies remnants to ashes with this Halloween exclusive! Provides warmth and light, and you can cook with it."
+    },
+    "553967074": {
+        "shortname": "wallpaper.wall",
+        "name": "Wallpaper Wall",
+        "description": null
     },
     "559147458": {
         "shortname": "fishtrap.small",
@@ -486,7 +631,7 @@
     },
     "567871954": {
         "shortname": "secretlabchair",
-        "name": "Secret Lab Chair",
+        "name": "Secretlab Chair",
         "description": "A luxurious, comfortable chair for long sessions of CCTV watching."
     },
     "573676040": {
@@ -514,6 +659,11 @@
         "name": "Table",
         "description": "Every home needs a table. A decorative item which provides comfort when in close proximity."
     },
+    "594041190": {
+        "shortname": "compass",
+        "name": "Compass",
+        "description": "A handy tool which indicates which direction you're facing. Will reveal your location on the map in Hardcore mode if equipped on your belt."
+    },
     "596469572": {
         "shortname": "rf.detonator",
         "name": "RF Transmitter",
@@ -532,7 +682,7 @@
     "603811464": {
         "shortname": "maxhealthtea.advanced",
         "name": "Advanced Max Health Tea",
-        "description": "A tea that increases your maximum health."
+        "description": "An advanced health tea, provides hydration and temporarily boosts maximum health a moderate amount."
     },
     "605467368": {
         "shortname": "ammo.rifle.incendiary",
@@ -542,7 +692,7 @@
     "607400343": {
         "shortname": "legacy.shelter.wood",
         "name": "Legacy Wood Shelter",
-        "description": "The classic s*** shack. A great starter base for any fresh spawn. There is a limit to how many you can place."
+        "description": "The classic s*** shack. A great starter base for any fresh spawn. You can only have one shelter deployed at anytime."
     },
     "609049394": {
         "shortname": "battery.small",
@@ -569,20 +719,40 @@
         "name": "Raw Pork",
         "description": "Raw pork. Eating it will damage your health, try cooking it first."
     },
+    "625599716": {
+        "shortname": "metal.shield",
+        "name": "Metal Shield",
+        "description": "A large sturdy metal shield, keeps arrows and bullets at bay. Usable with single handed weapons and tools."
+    },
     "634478325": {
         "shortname": "cctv.camera",
         "name": "CCTV Camera",
         "description": "A CCTV Camera system can be used for realtime surveillance and security around your base when powered and paired with the Computer Station."
+    },
+    "640470230": {
+        "shortname": "electric.fluorescentlight.ceiling",
+        "name": "Ceiling Fluorescent Light",
+        "description": "A flicker-free fluorescent light."
     },
     "642482233": {
         "shortname": "sticks",
         "name": "Sticks",
         "description": "Some long, some short."
     },
+    "647240052": {
+        "shortname": "triangle.rail.road.planter",
+        "name": "Triangle Rail Road Planter",
+        "description": "A triangle planter with enough room to plant 4 seeds."
+    },
     "649912614": {
         "shortname": "pistol.revolver",
         "name": "Revolver",
         "description": "A standard eight shot revolver."
+    },
+    "652793345": {
+        "shortname": "krieg.storage.horizontal",
+        "name": "Krieg Storage Crates",
+        "description": "Military-grade crates designed for efficient storage and durability. A staple of any well-supplied outpost."
     },
     "656371026": {
         "shortname": "carburetor3",
@@ -598,6 +768,11 @@
         "shortname": "carburetor1",
         "name": "Low Quality Carburetor",
         "description": "A low quality carburetor for a combustion engine. Mixes air and fuel to the proper ratio."
+    },
+    "656829501": {
+        "shortname": "electric.wallcabinet",
+        "name": "Wall Cabinet",
+        "description": "A cabinet with a shelf for small items."
     },
     "657352755": {
         "shortname": "beachtable",
@@ -636,23 +811,38 @@
     },
     "695450239": {
         "shortname": "spear.cny",
-        "name": "Chinese new year spear",
-        "description": "A Chinese new year themed metal spear"
+        "name": "Lunar New Year Spear",
+        "description": "A Chinese themed New Year themed metal Spear"
     },
     "696029452": {
         "shortname": "map",
         "name": "Paper Map",
         "description": "Helps you figure out where you are. You can annotate the map by right-clicking and drawing on it.\n\n\nDrag the map into your belt bar to make it active. You will then be able to view the map by holding down the map button (G by default)."
     },
+    "696029539": {
+        "shortname": "hab",
+        "name": "Hot Air Balloon",
+        "description": "A Hot Air Balloon."
+    },
     "699075597": {
         "shortname": "woodcross",
         "name": "Wooden Cross",
         "description": "A wooden cross marking the remains of an unknown soul"
     },
+    "703057617": {
+        "shortname": "military flamethrower",
+        "name": "Military Flame Thrower",
+        "description": "A Military grade flamethrower. Uses low grade fuel as ammunition."
+    },
     "709206314": {
         "shortname": "hat.tigermask",
         "name": "Tiger Mask",
         "description": "A special tiger mask to celebrate Chinese New Year"
+    },
+    "721798950": {
+        "shortname": "vehicle.car_radio",
+        "name": "Car Radio",
+        "description": "A small radio to use in cars. Will only work while the car is turned on."
     },
     "722955039": {
         "shortname": "gun.water",
@@ -662,7 +852,12 @@
     "723407026": {
         "shortname": "woodmirror.standing",
         "name": "Wood Mirror Standing",
-        "description": "A standing wooden mirror"
+        "description": "A standing wooden frontier themed mirror"
+    },
+    "734320711": {
+        "shortname": "orchid",
+        "name": "Orchid",
+        "description": "Smells nice."
     },
     "742745918": {
         "shortname": "industrial.splitter",
@@ -684,6 +879,11 @@
         "name": "Medium Present",
         "description": "A medium present, might be good! Collect 5 to upgrade to a larger present."
     },
+    "756890702": {
+        "shortname": "wall.external.high.adobe",
+        "name": "High External Adobe Wall",
+        "description": "A high stone wall used to keep people off your property."
+    },
     "762289806": {
         "shortname": "electric.sirenlight",
         "name": "Siren Light",
@@ -699,10 +899,15 @@
         "name": "Pistol Bullet",
         "description": "Ammunition for a Pistol. Loses velocity when fired over long distances resulting in slightly decreased damage."
     },
+    "789333045": {
+        "shortname": "sunken.knife",
+        "name": "Sunken Combat Knife",
+        "description": "A corroded sunken knife designed for close combat engagements, can attack while sprinting. Best in class at harvesting flesh."
+    },
     "794356786": {
         "shortname": "attire.hide.boots",
         "name": "Hide Boots",
-        "description": "Boots made from the hide of an animal."
+        "description": "Simple hide boots, made with common materials. Basic all-round protection."
     },
     "794443127": {
         "shortname": "xmas.tree",
@@ -717,7 +922,7 @@
     "795371088": {
         "shortname": "shotgun.pump",
         "name": "Pump Shotgun",
-        "description": "A Shotgun. Fires six rounds."
+        "description": "A Shotgun. Fires 8 rounds."
     },
     "803222026": {
         "shortname": "box.repair.bench",
@@ -727,12 +932,17 @@
     "803954639": {
         "shortname": "seed.blue.berry",
         "name": "Blue Berry Seed",
-        "description": "These blue berry seeds can be planted in the ground and grown to collect additional food.\n\n\nPlanting these seeds in a planter, and then watering them with large quantities of water yields significantly more Corn and faster groth."
+        "description": "These blue berry seeds can be planted in the ground and grown to collect additional food.\n\n\nPlanting these seeds in a planter, and then watering them with large quantities of water yields significantly more berries and faster growth."
     },
     "809199956": {
         "shortname": "gravestone",
         "name": "Gravestone",
         "description": "A Gravestone marking the remains of an unknown soul"
+    },
+    "809689733": {
+        "shortname": "mummymask",
+        "name": "Mummy Mask",
+        "description": "A classic halloween costume mask which provides decent protection."
     },
     "809942731": {
         "shortname": "scarecrowhead",
@@ -744,15 +954,25 @@
         "name": "Cooked Wolf Meat",
         "description": "Cooked Wolf Meat. Eating it will restore some health, hunger, and thirst."
     },
+    "814297925": {
+        "shortname": "medieval.box.wooden.large",
+        "name": "Medieval Large Wood Box",
+        "description": "Keep your things in this medieval themed wooden storage box. Stores up to 48 items."
+    },
     "818733919": {
         "shortname": "door.hinged.industrial.a",
         "name": "Industrial Door",
-        "description": "Medium strength door, vulnerable to explosives."
+        "description": "A red industrial door with a window."
     },
     "818877484": {
         "shortname": "pistol.semiauto",
         "name": "Semi-Automatic Pistol",
         "description": "A semi-automatic pistol, fires rapidly and with good accuracy."
+    },
+    "821588319": {
+        "shortname": "bicycle",
+        "name": "Bicycle",
+        "description": "A pedal bike."
     },
     "826309791": {
         "shortname": "sign.post.town.roof",
@@ -762,17 +982,17 @@
     "830839496": {
         "shortname": "seed.red.berry",
         "name": "Red Berry Seed",
-        "description": "These red berry seeds can be planted in the ground and grown to collect additional food.\n\n\nPlanting these seeds in a planter, and then watering them with large quantities of water yields significantly more Corn and faster groth."
+        "description": "These red berry seeds can be planted in the ground and grown to collect additional food.\n\n\nPlanting these seeds in a planter, and then watering them with large quantities of water yields significantly more berries and faster growth."
     },
     "831955134": {
         "shortname": "skylantern.skylantern.purple",
         "name": "Sky Lantern - Purple",
-        "description": ""
+        "description": "#skylantern.skylantern.purple.desc"
     },
     "832133926": {
         "shortname": "wood.armor.pants",
         "name": "Wood Armor Pants",
-        "description": "A shoddy piece of leg armor made from Wood and rope."
+        "description": "A shoddy piece of leg armor made from simple materials, provides some basic protection from melee and ranged attacks."
     },
     "833533164": {
         "shortname": "box.wooden.large",
@@ -787,7 +1007,7 @@
     "838308300": {
         "shortname": "weapon.mod.burstmodule",
         "name": "Burst Module",
-        "description": "Forces the weapon to fire in 3 round bursts."
+        "description": "A weapon attachment that modifies recoil and rate of fire. Allows weapon to fire in 3 round bursts when turned on. Use [+firemode] to toggle on or off."
     },
     "838831151": {
         "shortname": "clone.blue.berry",
@@ -864,20 +1084,40 @@
         "name": "Passenger Vehicle Module",
         "description": "Dual module seating."
     },
+    "912235912": {
+        "shortname": "clone.sunflower",
+        "name": "Sunflower Clone",
+        "description": "A clipping of a sunflower plant."
+    },
     "915408809": {
         "shortname": "ammo.grenadelauncher.smoke",
         "name": "40mm Smoke Grenade",
         "description": "Ammunition for a 40mm Grenade Launcher."
+    },
+    "920930831": {
+        "shortname": "industrial.wall.light.blue",
+        "name": "Blue Industrial Wall Light",
+        "description": "A small blue light source."
+    },
+    "924598634": {
+        "shortname": "clone.wheat",
+        "name": "Wheat Clone",
+        "description": "A Clipping of a Wheat Plant."
     },
     "926800282": {
         "shortname": "valve2",
         "name": "Medium Quality Valves",
         "description": "Medium quality poppet valves for a combustion engine. Valves control the intake and exhaust flow."
     },
+    "935606207": {
+        "shortname": "minigun",
+        "name": "Minigun",
+        "description": "A military issue belt-fed machine gun with that must be spun up to fire. Fires rapidly once spun up at the expense of movement speed."
+    },
     "935692442": {
         "shortname": "tshirt.long",
         "name": "Longsleeve T-Shirt",
-        "description": "A t-shirt with long sleeves."
+        "description": "Long sleeve tshirt, versatile clothing for protection against damage and the elements."
     },
     "936496778": {
         "shortname": "floor.grill",
@@ -894,6 +1134,11 @@
         "name": "Large Hunting Trophy",
         "description": "A large trophy stand to mount the head of killed animals or enemies."
     },
+    "962186730": {
+        "shortname": "tincan.alarm",
+        "name": "Tin Can Alarm",
+        "description": "A primitive perimeter alarm made from hanging tin cans. Clatters loudly when disturbed, alerting you to any trespassers. Simple but effective."
+    },
     "963906841": {
         "shortname": "rock",
         "name": "Rock",
@@ -902,17 +1147,27 @@
     "968019378": {
         "shortname": "clatter.helmet",
         "name": "Clatter Helmet",
-        "description": "A special item for those who own Clatter."
+        "description": "Special helmet for players who own Clatter and have played for at least 30 minutes, replaces the bucket helmet."
     },
     "968421290": {
         "shortname": "connected.speaker",
         "name": "Connected Speaker",
         "description": "A small speaker that will play any audio from a connected Boom Box."
     },
+    "969768382": {
+        "shortname": "reinforced.wooden.shield",
+        "name": "Reinforced Wooden Shield",
+        "description": "A basic wooden shield with added protection, keeps you safe but not for long. Usable with single handed weapons and tools."
+    },
     "971362526": {
         "shortname": "skull.trophy.jar",
         "name": "Skull Trophy",
         "description": "A decorative mount that can hold the skull of a friend or foe."
+    },
+    "972302244": {
+        "shortname": "hazmatsuit.kick",
+        "name": "Kick Hazmat",
+        "description": "Hazmat obtained during Kick Drops 2025"
     },
     "975983052": {
         "shortname": "trophy",
@@ -922,7 +1177,7 @@
     "980333378": {
         "shortname": "attire.hide.poncho",
         "name": "Hide Poncho",
-        "description": "A Poncho made from the hide of an animal."
+        "description": "Primitive armour for the chest made from animal skin. One size fits all. Offers some basic protection from damage and the elements."
     },
     "988652725": {
         "shortname": "smart.switch",
@@ -947,12 +1202,17 @@
     "998894949": {
         "shortname": "seed.corn",
         "name": "Corn Seed",
-        "description": "Corn seeds can be found when picking wild Corn plants. These seeds can be planted in the ground and grown to collect additional food.\n\n\nPlanting these seeds in a planter, and then watering them with large quantities of water yields significantly more Corn and faster groth."
+        "description": "Corn seeds can be found when picking wild Corn plants. These seeds can be planted in the ground and grown to collect additional food.\n\n\nPlanting these seeds in a planter, and then watering them with large quantities of water yields significantly more corn and faster growth."
     },
     "999690781": {
         "shortname": "geiger.counter",
         "name": "Geiger Counter",
         "description": "A geiger counter used by scientists"
+    },
+    "1004843240": {
+        "shortname": "seed.orchid",
+        "name": "Orchid Seed",
+        "description": "Orchid seeds can be found when picking wild Orchids."
     },
     "1015352446": {
         "shortname": "submarineduo",
@@ -989,6 +1249,11 @@
         "name": "Christmas Lights",
         "description": "A string of colored lights to decorate your home"
     },
+    "1065594600": {
+        "shortname": "hazmatsuit.pilot",
+        "name": "Pilot Hazmat",
+        "description": "A hazmat suit made from a fighter pilot's flight suit."
+    },
     "1072924620": {
         "shortname": "sparkplug3",
         "name": "High Quality Spark Plugs",
@@ -1024,6 +1289,11 @@
         "name": "Barbeque",
         "description": "A makeshift Barbeque. You can cook significant amounts of food with this."
     },
+    "1099611828": {
+        "shortname": "clothing.mod.armorinsert_metal",
+        "name": "Metal Armor Insert",
+        "description": "Metal insert for crafted clothing and armor, provides extra protection from projectiles."
+    },
     "1103488722": {
         "shortname": "snowballgun",
         "name": "Snowball Gun",
@@ -1054,10 +1324,25 @@
         "name": "Attack Helicopter",
         "description": "A fairly solid helicopter with weapons capability."
     },
+    "1115193056": {
+        "shortname": "wall.frame.lunar2025_a",
+        "name": "Wall Divider Pack",
+        "description": "A Lunar New Year themed decorative wall divider with geometric inlay"
+    },
+    "1121416193": {
+        "shortname": "purecoolingtea",
+        "name": "Pure Cooling Tea",
+        "description": "A pure cooling tea that temporarily decreases your max and core temperature."
+    },
     "1121925526": {
         "shortname": "candycane",
         "name": "Candy Cane",
         "description": "A very old candy cane from 2014"
+    },
+    "1130729138": {
+        "shortname": "fish.spoiled",
+        "name": "Spoiled Fish Meat",
+        "description": "Spoiled Fish Meat. Consuming will damage your health."
     },
     "1132603396": {
         "shortname": "gunrack_stand",
@@ -1068,6 +1353,11 @@
         "shortname": "ceilinglight",
         "name": "Ceiling Light",
         "description": "A small ceiling mounted light source."
+    },
+    "1145722690": {
+        "shortname": "catapult",
+        "name": "Catapult",
+        "description": "An improvised catapult siege weapon. Built for flinging destructive projectiles with questionable accuracy. Can be towed by horses."
     },
     "1149964039": {
         "shortname": "storage.monitor",
@@ -1109,10 +1399,25 @@
         "name": "Metal Detector",
         "description": "Detects metal objects which may otherwise be hidden. When the light flashes, or you hear a beep, aim to search for items. Increase the bar until a flag appears. Dig at the flag with a melee item to reveal what it is. Different areas yield different rewards"
     },
+    "1168916338": {
+        "shortname": "grenade.bee",
+        "name": "Bee Grenade",
+        "description": "A fragile glass jar full of bees. Breaking upon impact, the bees will find the nearest player to attack. Careful where you throw it!"
+    },
     "1171735914": {
         "shortname": "electric.andswitch",
         "name": "AND Switch",
         "description": "A logic gate that allows electrical passthrough if BOTH inputs receives power, passthrough amount is the greater of either power source"
+    },
+    "1174484438": {
+        "shortname": "mini fridge",
+        "name": "Mini Fridge",
+        "description": "Ideal for preserving food and keeping items cool."
+    },
+    "1174957864": {
+        "shortname": "cupboard.tool.shockbyte",
+        "name": "Shockbyte Tool Cupboard",
+        "description": "Ensure 100% Tool Cupboard uptime with this Tool Cupboard skin."
     },
     "1176355476": {
         "shortname": "concretehatchet",
@@ -1124,10 +1429,20 @@
         "name": "Elevator",
         "description": "A powered elevator. Place another elevator above or below this to connect it. Requires power."
     },
+    "1178325727": {
+        "shortname": "wheat",
+        "name": "Wheat",
+        "description": "A bundle of wheat. Edible, but better off in a cooking recipe."
+    },
     "1181207482": {
         "shortname": "heavy.plate.helmet",
         "name": "Heavy Plate Helmet",
         "description": "Offers superior protection at the cost of reduced vision and movement speed."
+    },
+    "1184215560": {
+        "shortname": "spoiled.produce",
+        "name": "Spoiled Produce",
+        "description": "A spoiled fruit or vegetable. It's so far gone it's hard to tell what it originally was."
     },
     "1186655046": {
         "shortname": "vehicle.2mod.fuel.tank",
@@ -1252,7 +1567,7 @@
     "1293102274": {
         "shortname": "electric.xorswitch",
         "name": "XOR Switch",
-        "description": "An exclusive-or logic gate that allows electrical passthrough if ONLY ONE input receives power, passthrough amount is whichever single input is active. if BOTH inputs recieve power, passthrough will be zero."
+        "description": "An exclusive-or logic gate that allows electrical passthrough if ONLY ONE input receives power, passthrough amount is whichever single input is active. If BOTH inputs recieve power, passthrough will be zero."
     },
     "1296788329": {
         "shortname": "ammo.rocket.seeker",
@@ -1263,6 +1578,11 @@
         "shortname": "sign.neon.125x125",
         "name": "Small Neon Sign",
         "description": "A small neon sign!"
+    },
+    "1305765685": {
+        "shortname": "krieg.storage.vertical",
+        "name": "Krieg Storage Barrel",
+        "description": "Industrial barrels repurposed for the front lines. Sturdy, disciplined, and unmistakably Krieg."
     },
     "1307626005": {
         "shortname": "storage_barrel_b",
@@ -1316,8 +1636,18 @@
     },
     "1346158228": {
         "shortname": "pumpkinbasket",
-        "name": "Pumpkin Bucket",
+        "name": "Pumpkin Basket",
         "description": "A pumpkin basket to help you collect candy much faster during Trick or Treat events with left click. Use right click to throw candy"
+    },
+    "1348294923": {
+        "shortname": "bearmeat.spoiled",
+        "name": "Spoiled Bear Meat",
+        "description": "Spoiled Bear Meat. Consuming will damage your health."
+    },
+    "1350707894": {
+        "shortname": "jungle.rock",
+        "name": "Jungle Rock",
+        "description": "A Jungle Rock. The most basic melee weapon and gathering tool."
     },
     "1353298668": {
         "shortname": "door.hinged.toptier",
@@ -1397,7 +1727,7 @@
     "1394042569": {
         "shortname": "rhib",
         "name": "RHIB",
-        "description": ""
+        "description": null
     },
     "1397052267": {
         "shortname": "supply.signal",
@@ -1417,7 +1747,12 @@
     "1409529282": {
         "shortname": "door.closer",
         "name": "Door Closer",
-        "description": "Auotmatically closes your doors when left open."
+        "description": "Automatically closes your doors when left open."
+    },
+    "1412103380": {
+        "shortname": "seed.sunflower",
+        "name": "Sunflower Seed",
+        "description": "Sunflower seeds can be found when picking wild Sunflowers."
     },
     "1413014235": {
         "shortname": "fridge",
@@ -1429,10 +1764,20 @@
         "name": "Note",
         "description": "A scrap of paper for leaving notes."
     },
+    "1414245519": {
+        "shortname": "rose",
+        "name": "Rose",
+        "description": "Romantic AF."
+    },
     "1414245522": {
         "shortname": "rope",
         "name": "Rope",
         "description": "A Length of Rope."
+    },
+    "1420547167": {
+        "shortname": "horse.costume",
+        "name": "Horse Costume",
+        "description": "An inflatable horse costume. Acting as a replacement for wooden pants, you can equip this item to look as silly as possible."
     },
     "1422530437": {
         "shortname": "deermeat.raw",
@@ -1444,10 +1789,20 @@
         "name": "Water Bucket",
         "description": "A bucket for transporting water or other liquids."
     },
+    "1426097945": {
+        "shortname": "cocoknight.armor.torso",
+        "name": "Coconut Armor Chestplate",
+        "description": "A shoddy piece of body armor made from coconut and plants, provides some basic protection from melee and ranged attacks."
+    },
     "1426574435": {
         "shortname": "minihelicopter.repair",
-        "name": "MC repair",
-        "description": "MC repair dummy"
+        "name": "Minicopter",
+        "description": null
+    },
+    "1428574144": {
+        "shortname": "hopper",
+        "name": "Hopper",
+        "description": "Will suck up any dropped items in it's radius while powered"
     },
     "1430085198": {
         "shortname": "industrial.crafter",
@@ -1464,10 +1819,20 @@
         "name": "Chainlink Fence Gate",
         "description": "A Chainlink Fence Gate."
     },
+    "1456143403": {
+        "shortname": "cookingworkbench",
+        "name": "Cooking Workbench",
+        "description": "Used to cook advanced recipes for food, fuel, ammunition and explosives."
+    },
     "1463862472": {
         "shortname": "wantedposter.wantedposter4",
         "name": "Wanted Poster 4",
         "description": "A poster that can display a given player's face as wanted."
+    },
+    "1467878256": {
+        "shortname": "pie.pork",
+        "name": "Pork Pie",
+        "description": "Tempting pork pie, provides a boost to hunger, health and hydration. Improves healing rate from other sources for a short time."
     },
     "1478091698": {
         "shortname": "weapon.mod.muzzlebrake",
@@ -1477,7 +1842,17 @@
     "1480022580": {
         "shortname": "oretea",
         "name": "Basic Ore Tea",
-        "description": "A tea that increases the amount of ore you receive."
+        "description": "A basic ore tea, provides hydration and temporarily increases your yield from harvesting ores a small amount."
+    },
+    "1482871705": {
+        "shortname": "3module car chassis",
+        "name": "3 Module Car Chassis",
+        "description": "3 Module Car Chassis"
+    },
+    "1488606552": {
+        "shortname": "cupboard.tool.retro",
+        "name": "Retro Tool Cupboard",
+        "description": "Transform your tool cupboard experience with this modified Hi-Fi cabinet. Complete with retro displays indicating vital base data as well as frosted glass doors allowing you to view its contents of tools and resources!"
     },
     "1488979457": {
         "shortname": "jackhammer",
@@ -1494,10 +1869,20 @@
         "name": "Medium Frankenstein Torso",
         "description": "A balanced torso.\n\nCombined at a Frankenstein Table to create your very own monster."
     },
+    "1494014226": {
+        "shortname": "discord.trophy",
+        "name": "Discord Trophy",
+        "description": "A companion that reminds you of your youth."
+    },
     "1512054436": {
         "shortname": "clone.potato",
         "name": "Potato Clone",
         "description": "A Clipping of a Potato Plant."
+    },
+    "1516531815": {
+        "shortname": "harvestingtea",
+        "name": "Basic Harvesting Tea",
+        "description": "A basic harvesting tea, provides hydration and temporarily increases the amount of resources you receive from harvesting corpses a small amount."
     },
     "1516985844": {
         "shortname": "wall.frame.netting",
@@ -1527,7 +1912,7 @@
     "1524980732": {
         "shortname": "carvable.pumpkin",
         "name": "Carvable Pumpkin",
-        "description": "A pumpkin that you can carve. \n\nRequires wood as a fuel source."
+        "description": "A pumpkin you can carve any design you'd like into and light up at night. Requires wood as a fuel source."
     },
     "1525520776": {
         "shortname": "building.planner",
@@ -1582,7 +1967,7 @@
     "1556365900": {
         "shortname": "grenade.molotov",
         "name": "Molotov Cocktail",
-        "description": "An incendiary device"
+        "description": "A glass bottle filled with low grade fuel. Smashes and spreads fire when it lands, incredibly high damage to wood and players but innefective against stronger materials."
     },
     "1557173737": {
         "shortname": "sunglasses02red",
@@ -1607,7 +1992,7 @@
     "1568388703": {
         "shortname": "diesel_barrel",
         "name": "Diesel Fuel",
-        "description": "Appropriate fuel for the excavator"
+        "description": "Suitable fuel to power quarries and the giant excavator."
     },
     "1569882109": {
         "shortname": "fishingrod.handmade",
@@ -1624,10 +2009,20 @@
         "name": "Frankenstein Table",
         "description": "Place a monsters head, torso and legs into the table to summon Frankensteins monster."
     },
+    "1578317134": {
+        "shortname": "hazmat.plushy",
+        "name": "Hazmat Plushy",
+        "description": "A plushy of your favourite outfit made by the fabulous people at YouTooz.com"
+    },
     "1581210395": {
         "shortname": "planter.large",
         "name": "Large Planter Box",
         "description": "A large planter with enough room to plant 9 seeds."
+    },
+    "1586884551": {
+        "shortname": "lock.code.a.pilot",
+        "name": "Flight Control Codelock",
+        "description": "An electronic lock made of airplane parts. Locked and unlocked with four-digit code."
     },
     "1588298435": {
         "shortname": "rifle.bolt",
@@ -1644,6 +2039,11 @@
         "name": "Blue Jumpsuit",
         "description": "A Blue Jumpsuit"
     },
+    "1601800933": {
+        "shortname": "honey",
+        "name": "Jar of Honey",
+        "description": "A jar of honey. Good for reducing hunger and radiation, or could be saved for recipes. The source of the glass jar is a mystery."
+    },
     "1602646136": {
         "shortname": "spear.stone",
         "name": "Stone Spear",
@@ -1654,15 +2054,30 @@
         "name": "Confetti Cannon",
         "description": "Blast a cloud of birthday themed confetti cheer."
     },
+    "1604837581": {
+        "shortname": "wooden.shield",
+        "name": "Wooden Shield",
+        "description": "A basic wooden shield, won't last very long. Usable with single handed weapons and tools."
+    },
     "1608640313": {
         "shortname": "shirt.tanktop",
         "name": "Tank Top",
-        "description": "A tshirt without sleeves"
+        "description": "A tank top, comes with free stains. Basic protection, but better than nothing."
     },
     "1614528785": {
         "shortname": "frankensteins.monster.03.torso",
         "name": "Heavy Frankenstein Torso",
         "description": "Slightly slower, slightly stronger.\n\nCombined at a Frankenstein Table to create your very own monster."
+    },
+    "1619039771": {
+        "shortname": "electric.digitalclock",
+        "name": "Digital Clock",
+        "description": "A digital clock that displays the server time and lets you set alarms to pass power through when ringing. Ideal for synchronizing traps or timed events."
+    },
+    "1621942085": {
+        "shortname": "outbreak.sprayer",
+        "name": "Outbreak Sprayer",
+        "description": "An outbreak sprayer used by scientists"
     },
     "1623701499": {
         "shortname": "industrial.wall.light",
@@ -1673,6 +2088,11 @@
         "shortname": "snowman",
         "name": "Snowman",
         "description": "Get into the holiday spirit with this decorative snowman"
+    },
+    "1629564540": {
+        "shortname": "wallpaper.tool",
+        "name": "Wallpaper Tool",
+        "description": "Transform your base from a rusty shack to a cozy hideout! This tool lets you apply wallpaper on walls, floors and ceilings. A nice touch of style - until the next raid, at least.\n\nPress [+attack2] to select your skin."
     },
     "1638322904": {
         "shortname": "ammo.rocket.fire",
@@ -1707,7 +2127,7 @@
     "1659447559": {
         "shortname": "horse.armor.wood",
         "name": "Wooden Horse Armor",
-        "description": "A set of wooden horse armor"
+        "description": "A full body armor for a horse made of wood. Provides moderate protection for you and your steed, but with a reduction in movement speed."
     },
     "1660145984": {
         "shortname": "yellow.berry",
@@ -1724,10 +2144,20 @@
         "name": "Small Stocking",
         "description": "A small stocking. Hang it by a fire and you might just get a gift! Collect 6 to upgrade to a SUPER Stocking."
     },
+    "1673224590": {
+        "shortname": "pistol.semiauto.a.m15",
+        "name": "M15 Semi-Automatic Pistol",
+        "description": "A special issue Air Force semi-automatic pistol, fires rapidly and with good accuracy."
+    },
     "1675639563": {
         "shortname": "hat.beenie",
         "name": "Beenie Hat",
-        "description": "A wooly hat."
+        "description": "A wooly hat, offering some basic protection from damage and cold for your head."
+    },
+    "1680793490": {
+        "shortname": "boomerang",
+        "name": "Boomerang",
+        "description": "Can be used a melee weapon or as a throwable. Once thrown (with right click) it travels in an arc before coming back to you."
     },
     "1686524871": {
         "shortname": "xmas.decoration.gingerbreadmen",
@@ -1762,12 +2192,27 @@
     "1712261904": {
         "shortname": "maxhealthtea.pure",
         "name": "Pure Max Health Tea",
-        "description": "A tea that increases your maximum health."
+        "description": "A pure health tea, provides hydration and temporarily boosts maximum health a large amount."
     },
     "1714496074": {
         "shortname": "hat.candle",
         "name": "Candle Hat",
         "description": "A hat with a candle on top. You can turn the candle on in your inventory."
+    },
+    "1714509152": {
+        "shortname": "ballista.static",
+        "name": "Ballista",
+        "description": "A stationary ballista, perfect for defence. Can fire deadly bolts at distant targets."
+    },
+    "1717250161": {
+        "shortname": "electric.tablelight",
+        "name": "Electric Table Lamp",
+        "description": "A small light source made out of an old oil can."
+    },
+    "1719587208": {
+        "shortname": "weapon.mod.targetingattachment",
+        "name": "Targeting Attachment",
+        "description": "An internal weapon mod that allows the user to send pings to their team while the weapon is equipped."
     },
     "1719978075": {
         "shortname": "bone.fragments",
@@ -1777,7 +2222,7 @@
     "1722154847": {
         "shortname": "attire.hide.pants",
         "name": "Hide Pants",
-        "description": "Trousers made from the hide of an animal."
+        "description": "Trousers made from the hide of an animal. Moderate protection against animal attacks."
     },
     "1723747470": {
         "shortname": "xmas.decoration.lights",
@@ -1792,12 +2237,22 @@
     "1729374708": {
         "shortname": "oretea.pure",
         "name": "Pure Ore Tea",
-        "description": "A tea that increases the amount of ore you receive."
+        "description": "A pure ore tea, provides hydration and temporarily increases your yield when harvesting ores a large amount."
     },
     "1729712564": {
         "shortname": "photoframe.portrait",
         "name": "Portrait Photo Frame",
         "description": "A portrait oriented canvas for artists paintings."
+    },
+    "1730664641": {
+        "shortname": "wallpaper.ceiling",
+        "name": "Wallpaper Ceiling",
+        "description": null
+    },
+    "1732236518": {
+        "shortname": "caboose",
+        "name": "Caboose",
+        "description": "Caboose"
     },
     "1735402444": {
         "shortname": "discofloor.largetiles",
@@ -1812,7 +2267,7 @@
     "1746956556": {
         "shortname": "bone.armor.suit",
         "name": "Bone Armor",
-        "description": "A suit of armor made of bones."
+        "description": "A primitive suit of armor made of bones, weak protection from damage and the elements but better than nothing."
     },
     "1751045826": {
         "shortname": "hoodie",
@@ -1827,7 +2282,7 @@
     "1758333838": {
         "shortname": "rockingchair.rockingchair2",
         "name": "Teal",
-        "description": ""
+        "description": "A rocking chair that responds to your input. Don't fire whilst seated."
     },
     "1762167092": {
         "shortname": "greenidtag",
@@ -1899,6 +2354,11 @@
         "name": "Garry's Mod Tool Gun",
         "description": "Celebrating 15 Years of Garry's Mod! Use this tool gun to upgrade building parts. Right-click for the options. You can also pick up deployed objects while the hammer is equipped."
     },
+    "1811780502": {
+        "shortname": "water.radioactive",
+        "name": "Radioactive Water",
+        "description": "Glowing water. Consuming will damage your health and irradiate you."
+    },
     "1814288539": {
         "shortname": "knife.bone",
         "name": "Bone Knife",
@@ -1907,12 +2367,17 @@
     "1819863051": {
         "shortname": "skylantern",
         "name": "Sky Lantern",
-        "description": "A beautiful sky lantern. Can be launched in any direction. Has one inventory slot. Can be Ignited with a lit torch."
+        "description": "A set of beautiful sky lanterns. Comes in 5 colors. Can be launched in any direction. Has one inventory slot. Can be Ignited with a lit torch."
     },
     "1827479659": {
         "shortname": "wolfmeat.burned",
         "name": "Burnt Wolf Meat",
         "description": "Spoiled Wolf Meat. Consuming will damage your health."
+    },
+    "1831249347": {
+        "shortname": "catapult.ammo.boulder",
+        "name": "Scattershot",
+        "description": "A cluster of heavy rock projectiles for a catapult. Wide spread, pure kinetic damage on impact."
     },
     "1835946060": {
         "shortname": "electric.cabletunnel",
@@ -1927,7 +2392,7 @@
     "1840822026": {
         "shortname": "grenade.beancan",
         "name": "Beancan Grenade",
-        "description": "Unreliable explosive device."
+        "description": "An unreliable explosive grenade. Each one has a different length fuse, so you might lose some fingers. Can be used to make satchel charges."
     },
     "1846605708": {
         "shortname": "divertorch",
@@ -1942,17 +2407,32 @@
     "1850456855": {
         "shortname": "roadsign.kilt",
         "name": "Road Sign Kilt",
-        "description": "A shoddy piece of leg armor made from roadsigns."
+        "description": "A shoddy piece of leg armor made from roadsigns. Moderate protection from melee and projectiles."
     },
     "1856217390": {
         "shortname": "easterbasket",
         "name": "Egg Basket",
         "description": "An easter egg basket. Equip to pick up eggs during an easter egg hunt with left click. Use right click to throw"
     },
+    "1858828593": {
+        "shortname": "egg",
+        "name": "Egg",
+        "description": "An egg laid by a chicken, will hatch in a coop. Can be eaten raw but best saved for a recipe."
+    },
     "1865253052": {
         "shortname": "draculamask",
         "name": "Dracula Mask",
         "description": "A classic halloween costume mask which provides decent protection."
+    },
+    "1869224826": {
+        "shortname": "motorbike_sidecar",
+        "name": "Motorbike With Sidecar",
+        "description": "A motorbike with sidecar."
+    },
+    "1873004466": {
+        "shortname": "cocoknight.armor.gloves",
+        "name": "Coconut Armor Gloves",
+        "description": "Hand protection made of bark and plants, offers some protection to the upper body."
     },
     "1873897110": {
         "shortname": "bearmeat.cooked",
@@ -1972,7 +2452,7 @@
     "1878053256": {
         "shortname": "rowboat",
         "name": "Rowboat",
-        "description": ""
+        "description": null
     },
     "1882709339": {
         "shortname": "metalblade",
@@ -1998,6 +2478,11 @@
         "shortname": "spookyspeaker",
         "name": "Spooky Speaker",
         "description": "Frighten your guests with creepy and spooky halloween sounds!"
+    },
+    "1892536031": {
+        "shortname": "electric.fluorescentlight",
+        "name": "Fluorescent Light",
+        "description": "Bright enough to see what you’re doing."
     },
     "1895235349": {
         "shortname": "discoball",
@@ -2027,12 +2512,12 @@
     "1911552868": {
         "shortname": "seed.black.berry",
         "name": "Black Berry Seed",
-        "description": "These black berry seeds can be planted in the ground and grown to collect additional food.\n\n\nPlanting these seeds in a planter, and then watering them with large quantities of water yields significantly more Corn and faster groth."
+        "description": "These black berry seeds can be planted in the ground and grown to collect additional food.\n\n\nPlanting these seeds in a planter, and then watering them with large quantities of water yields significantly more berries and faster growth."
     },
     "1914691295": {
         "shortname": "pistol.prototype17",
         "name": "Prototype 17",
-        "description": "A burst fire prototype pistol"
+        "description": "A protype pistol with a built-in 3 round burst fire mode. Strong in close quarters. Swap between single shot and burst with [+firemode]"
     },
     "1916016738": {
         "shortname": "lightupmirror.standing",
@@ -2044,10 +2529,20 @@
         "name": "Burnt Horse Meat",
         "description": "Burned horse meat. Eating it will damage your health."
     },
+    "1925646349": {
+        "shortname": "porkmeat.spoiled",
+        "name": "Spoiled Pork Meat",
+        "description": "Spoiled Pork Meat. Consuming will damage your health."
+    },
     "1931713481": {
         "shortname": "black.raspberries",
         "name": "Black Raspberries",
         "description": "Black Raspberries picked from berry bushes. Eating it provides a small boost to health, hunger, and thirst."
+    },
+    "1937380239": {
+        "shortname": "frontier_hatchet",
+        "name": "Frontier Hatchet",
+        "description": "A Frontier Hatchet, useful for chopping trees and dismembering corpses."
     },
     "1946219319": {
         "shortname": "campfire",
@@ -2077,7 +2572,12 @@
     "1953903201": {
         "shortname": "pistol.nailgun",
         "name": "Nailgun",
-        "description": "A construction tool turned deadly"
+        "description": "A construction tool turned deadly."
+    },
+    "1954597876": {
+        "shortname": "catapult.ammo.bee",
+        "name": "Bee Catapult Bomb",
+        "description": "A bunch of Bee Grenades in a single catapult projectile. Creates swarms of Bees on impact."
     },
     "1965232394": {
         "shortname": "crossbow",
@@ -2114,6 +2614,11 @@
         "name": "High Quality Horse Shoes",
         "description": "Equipping these horse shoes will grant your horse additional movement speed"
     },
+    "1991794121": {
+        "shortname": "trike",
+        "name": "Trike",
+        "description": "A three-wheeled bicycle."
+    },
     "1992974553": {
         "shortname": "burlap.trousers",
         "name": "Burlap Trousers",
@@ -2147,7 +2652,17 @@
     "2024467711": {
         "shortname": "scraptea.pure",
         "name": "Pure Scrap Tea",
-        "description": "A tea that increases the amount of scrap you receive from barrels."
+        "description": "A pure scrap tea, temporarily increases the amount of scrap you receive from barrels a large amount."
+    },
+    "2036395619": {
+        "shortname": "dart.scatter",
+        "name": "Scatter Dart",
+        "description": "A spread shot dart that fires multiple smaller darts."
+    },
+    "2039177180": {
+        "shortname": "pie.bear",
+        "name": "Bear Pie",
+        "description": "A pie made of bear meat, provides a boost to hunger, health and hydration. Increases effect of harvesting teas but reduces their duration."
     },
     "2040726127": {
         "shortname": "knife.combat",
@@ -2158,6 +2673,11 @@
         "shortname": "floor.triangle.ladder.hatch",
         "name": "Triangle Ladder Hatch",
         "description": "A hatch that opens and changes into a ladder."
+    },
+    "2047789913": {
+        "shortname": "clothing.mod.armorinsert_lead",
+        "name": "Lead Armor Insert",
+        "description": "Lead insert that adds radiation protection for crafted clothes and armor."
     },
     "2048317869": {
         "shortname": "skull.wolf",
@@ -2174,6 +2694,11 @@
         "name": "Factory Door",
         "description": "Medium strength door, vulnerable to explosives. Contains a bulletproof viewing portal"
     },
+    "2054929933": {
+        "shortname": "rifle.ak.jungle",
+        "name": "Jungle Relic Assault Rifle",
+        "description": "Jungle Relic themed high damage machine rifle."
+    },
     "2055695285": {
         "shortname": "frontiermirror.medium",
         "name": "Frontier Mirror Medium",
@@ -2182,7 +2707,7 @@
     "2063916636": {
         "shortname": "oretea.advanced",
         "name": "Advanced Ore Tea",
-        "description": "A tea that increases the amount of ore you receive."
+        "description": "An advanced ore tea, provides hydration and temporarily increases your yield from ores a moderate amount."
     },
     "2068884361": {
         "shortname": "smallbackpack",
@@ -2193,6 +2718,11 @@
         "shortname": "sign.pole.banner.large",
         "name": "Large Banner on pole",
         "description": "A large banner hanging on a pole."
+    },
+    "2083256995": {
+        "shortname": "t1_smg",
+        "name": "Handmade SMG",
+        "description": "An extremely basic automatic firearm. Low damage and accuracy."
     },
     "2087678962": {
         "shortname": "searchlight",
@@ -2232,12 +2762,77 @@
     "2126889441": {
         "shortname": "santabeard",
         "name": "Santa Beard",
-        "description": "A santa beard. Ho Ho ho."
+        "description": "A santa beard. Ho Ho ho. This item acts as a hairy bandana."
+    },
+    "2130820932": {
+        "shortname": "charity.plushy.01",
+        "name": "Cancer Research UK Plushie",
+        "description": "A soft and squishy plush that provides comfort in your base. First sold on the Rust store in October 2025 to support Cancer Research UK, each purchase helped fund real-world cancer research.\n\nwww.cancerresearchuk.org"
+    },
+    "2130820933": {
+        "shortname": "charity.plushy.02",
+        "name": "Ronald McDonald House UK Plushie",
+        "description": "A soft and squishy plush that provides comfort in your base. First sold on the Rust store in October 2025 to support Ronald McDonald House Charities UK, helping ease the burden on families by providing free ‘home away from home’ accommodation near hospitals.\n\nwww.rmhc.org.uk"
     },
     "2133269020": {
         "shortname": "clone.red.berry",
         "name": "Red Berry Clone",
         "description": "A clipping of a Red Berry Plant."
+    },
+    "-226151558": {
+        "shortname": "2module car chassis",
+        "name": "2 Module Car Chassis",
+        "description": "2 Module Car Chassis"
+    },
+    "-866121090": {
+        "shortname": "2module car",
+        "name": "2 Module Car",
+        "description": "A motorbike."
+    },
+    "-831725027": {
+        "shortname": "3module car",
+        "name": "3 Module Car",
+        "description": "3 Module Car"
+    },
+    "-935322684": {
+        "shortname": "4module car",
+        "name": "4 Module Car",
+        "description": "4 Module Car"
+    },
+    "-880494890": {
+        "shortname": "abyss.barrel.horizontal",
+        "name": "Abyss Horizontal Storage Tank",
+        "description": "Horizontal Abyss container taken from the depths of the ocean"
+    },
+    "-919882824": {
+        "shortname": "abyss.barrel.vertical",
+        "name": "Abyss Vertical Storage Tank",
+        "description": "Vertical Abyss container taken from the depths of the ocean"
+    },
+    "-1896395719": {
+        "shortname": "advancedblueprintfragment",
+        "name": "Advanced Blueprint Fragment",
+        "description": "Precision schematics with complex information, multiple fragments are necessary for crafting a Tier 3 Workbench."
+    },
+    "-1498613415": {
+        "shortname": "advancedcoolingtea",
+        "name": "Advanced Cooling Tea",
+        "description": "An advanced cooling tea, provides hydration and temporarily decreases your max and core temperature."
+    },
+    "-652889722": {
+        "shortname": "advancedcraftingtea_quality",
+        "name": "Advanced Crafting Quality Tea",
+        "description": "An advanced crafting tea, provides hydration and temporarily increases the chances of a higher quality crafting outcome."
+    },
+    "-334418777": {
+        "shortname": "advancedwarmingtea",
+        "name": "Advanced Warming Tea",
+        "description": "An advanced warming tea that temporarily increases both your core and minimum temperature."
+    },
+    "-1385721419": {
+        "shortname": "advanceharvestingtea",
+        "name": "Advanced Harvesting Tea",
+        "description": "An advanced harvesting tea, provides hydration and temporarily boosts the amount of resources you receive from harvesting corpses a moderate amount."
     },
     "-2097376851": {
         "shortname": "ammo.nailgun.nails",
@@ -2277,7 +2872,7 @@
     "-384243979": {
         "shortname": "ammo.rocket.sam",
         "name": "SAM Ammo",
-        "description": "Ammunition for a Sam Site, This missile contains a rudimentary guidance system to help it navigate through strong winds."
+        "description": "Ammunition for a SAM Site. This missile contains a rudimentary guidance system to help it navigate through strong winds."
     },
     "-17123659": {
         "shortname": "ammo.rocket.smoke",
@@ -2337,7 +2932,7 @@
     "-1773144852": {
         "shortname": "attire.hide.skirt",
         "name": "Hide Skirt",
-        "description": "A Skirt made from the hide of an animal."
+        "description": "Simple hide skirt, made with common materials. Basic all-round protection."
     },
     "-1506417026": {
         "shortname": "attire.ninja.suit",
@@ -2364,6 +2959,36 @@
         "name": "Salvaged Axe",
         "description": "A high-yield resource gathering axe. Slower than the Hatchet."
     },
+    "-19318653": {
+        "shortname": "ballista.bolt.hammerhead",
+        "name": "Hammerhead Bolt",
+        "description": "Heavy and solid bolt for a ballista, designed to hammer through doors."
+    },
+    "-1987565603": {
+        "shortname": "ballista.bolt.incendiary",
+        "name": "Incendiary Bolt",
+        "description": "A fire-tipped bolt for a ballista, wrapped in burning cloth, ignites upon impact."
+    },
+    "-1127003365": {
+        "shortname": "ballista.bolt.piercer",
+        "name": "Piercer Bolt",
+        "description": "A piercing bolt for a ballista, capable of penetrating armored vehicles."
+    },
+    "-357442017": {
+        "shortname": "ballista.bolt.pitchfork",
+        "name": "Pitchfork Bolt",
+        "description": "A wide-impact bolt for a ballista, covering a large area while dealing moderate damage."
+    },
+    "-759279626": {
+        "shortname": "ballista.mounted",
+        "name": "Mounted Ballista",
+        "description": "A ballista mounted on wheels, designed for mobility and capable of firing bolts at distant targets. Can be towed by horses."
+    },
+    "-1652561344": {
+        "shortname": "bamboo.barrel",
+        "name": "Bamboo Barrel",
+        "description": "Keep your things in this bamboo barrel. Stores up to 48 items. Cannot be locked."
+    },
     "-2072273936": {
         "shortname": "bandage",
         "name": "Bandage",
@@ -2379,15 +3004,35 @@
         "name": "Concrete Barricade",
         "description": "A barricade made out of Stones."
     },
+    "-424687710": {
+        "shortname": "barricade.medieval",
+        "name": "Medieval Barricade",
+        "description": "A medieval barricade. Designed to block paths and provide defensive cover as well as being an effective tool to fortify your base."
+    },
     "-559599960": {
         "shortname": "barricade.sandbags",
         "name": "Sandbag Barricade",
         "description": "A protective barricade made out of Sand Bags."
     },
+    "-143481979": {
+        "shortname": "basicblueprintfragment",
+        "name": "Basic Blueprint Fragment",
+        "description": "Damaged diagrams containing partial information to constuct a Tier 2 Workbench for advanced crafting. Several fragments are needed.\n\n20 Basic Fragments can be pieced together to make an Advanced Fragment."
+    },
     "-1274093662": {
         "shortname": "bathtub.planter",
         "name": "Bath Tub Planter",
         "description": "A small planter with enough room to plant 3 seeds."
+    },
+    "-479314201": {
+        "shortname": "batteringram.head.repair",
+        "name": "Battering Ram Head",
+        "description": null
+    },
+    "-187304968": {
+        "shortname": "batteringram",
+        "name": "Battering Ram",
+        "description": "A reinforced siege weapon built for smashing through wooden and stone constructions with brute force. Must be repaired with high quality metal to keep functioning."
     },
     "-321431890": {
         "shortname": "beachchair",
@@ -2404,6 +3049,16 @@
         "name": "Beach Towel",
         "description": "A colourful beach towel. Placing this will give you a location to respawn."
     },
+    "-576866254": {
+        "shortname": "beanbagseatfabric",
+        "name": "Fabric Beanbag Seat",
+        "description": "A cozy fabric beanbag seat to sink in to."
+    },
+    "-1220928936": {
+        "shortname": "beanbagseatleather",
+        "name": "Leather Beanbag Seat",
+        "description": "A cozy leather beanbag seat to sink in to."
+    },
     "-989755543": {
         "shortname": "bearmeat.burned",
         "name": "Burnt Bear Meat",
@@ -2419,6 +3074,21 @@
         "name": "Bed",
         "description": "A Bed. Placing this will give you a place to respawn and can be used much more frequently than a sleeping bag. Note: Must be placed inside a building."
     },
+    "-1318837358": {
+        "shortname": "bigcatmeat.cooked",
+        "name": "Cooked Big Cat Meat",
+        "description": "Delicious Big Cat Meat, Eating it will restore some health, hunger, and thirst."
+    },
+    "-2095813057": {
+        "shortname": "bigcatmeat",
+        "name": "Raw Big Cat Meat",
+        "description": "Raw Big Cat Meat. Eating it will damage your health, try cooking it first."
+    },
+    "-851288382": {
+        "shortname": "blowpipe",
+        "name": "Blow Pipe",
+        "description": "A blown weapon that fires darts with different effects."
+    },
     "-586342290": {
         "shortname": "blueberries",
         "name": "Blueberries",
@@ -2428,6 +3098,11 @@
         "shortname": "blueprintbase",
         "name": "Blueprint",
         "description": "Blueprint"
+    },
+    "-880412831": {
+        "shortname": "blunderbuss",
+        "name": "Blunderbuss",
+        "description": "A Shotgun with two barrels allowing two shots to be fired in quick succession before needing to reload."
     },
     "-1478094705": {
         "shortname": "boogieboard",
@@ -2474,10 +3149,25 @@
         "name": "Cassette - Medium",
         "description": "A tape that you can record audio on to using a Cassette Recorder. Stores up to 20s of audio."
     },
+    "-1827561369": {
+        "shortname": "catapult.ammo.explosive",
+        "name": "Propane Explosive Bomb",
+        "description": "An explosive propane-filled keg, devastating to structures. Can be placed or used as a projectile in a catapult."
+    },
+    "-484006286": {
+        "shortname": "catapult.ammo.incendiary",
+        "name": "Firebomb",
+        "description": "A crude firebomb made of fuel-filled jugs wrapped in a net. Can be placed or used as a projectile in a catapult."
+    },
+    "-463012608": {
+        "shortname": "chair.ejector.seat",
+        "name": "Salvaged Ejector Seat",
+        "description": "A chair made from an ejector seat. A decorative item which provides comfort while seated. Stays put."
+    },
     "-1944704288": {
         "shortname": "chair.icethrone",
         "name": "Ice Throne",
-        "description": "Every home needs a chair. A decorative item which provides comfort while seated."
+        "description": "An Ice Throne. Fit for the one true arctic warlord."
     },
     "-1938052175": {
         "shortname": "charcoal",
@@ -2503,6 +3193,11 @@
         "shortname": "chicken.spoiled",
         "name": "Spoiled Chicken",
         "description": "Spoiled Chicken. Eating it will damage your health."
+    },
+    "-2018158920": {
+        "shortname": "chickencoop",
+        "name": "Chicken Coop",
+        "description": "An enclosure to keep some chickens around. Chickens with plenty of food, water and sunlight produce more eggs."
     },
     "-1916473915": {
         "shortname": "chineselantern",
@@ -2534,15 +3229,50 @@
         "name": "Hemp Clone",
         "description": "A clipping of a hemp plant."
     },
+    "-798662404": {
+        "shortname": "clone.orchid",
+        "name": "Orchid Clone",
+        "description": "A clipping of an orchid plant."
+    },
+    "-19360132": {
+        "shortname": "clone.rose",
+        "name": "Rose Clone",
+        "description": "A clipping of a rose plant."
+    },
     "-858312878": {
         "shortname": "cloth",
         "name": "Cloth",
         "description": "Cloth from an animal or a Hemp Bush. Used in many clothing items, weapons, and more."
     },
+    "-606898372": {
+        "shortname": "clothing.mannequin",
+        "name": "#clothingmannequin",
+        "description": "#clothing.mannequin.desc"
+    },
+    "-903796529": {
+        "shortname": "clothing.mod.armorinsert_asbestos",
+        "name": "Asbestos Armor Insert",
+        "description": "Asbestos insert providing extra protection from heat for crafted clothes and armor."
+    },
+    "-593892112": {
+        "shortname": "clothing.mod.armorinsert_wood",
+        "name": "Wooden Armor Insert",
+        "description": "Wood insert for crafted clothes and armor, provides some extra protection from bullets and melee."
+    },
+    "-582467439": {
+        "shortname": "cocoknight.armor.helmet",
+        "name": "Coconut Armor Helmet",
+        "description": "A shoddy helmet made from coconut, provides some basic protection from melee and ranged attacks."
+    },
     "-803263829": {
         "shortname": "coffeecan.helmet",
         "name": "Coffee Can Helmet",
         "description": "A Coffee Can Helmet. It provides a level of regional protection from inflicted damage."
+    },
+    "-1247485104": {
+        "shortname": "command.block",
+        "name": "Command Block",
+        "description": "A block that runs commands"
     },
     "-1488398114": {
         "shortname": "composter",
@@ -2559,6 +3289,21 @@
         "name": "Concrete Pickaxe",
         "description": "A salvaged piece of concrete and rebar with a sharp edge. Can be used to harvest Stone, Metal ore and Sulfur ore."
     },
+    "-1260229965": {
+        "shortname": "coolingtea",
+        "name": "Basic Cooling Tea",
+        "description": "A basic cooling tea that temporarily decreases your max and core temperature."
+    },
+    "-1081599445": {
+        "shortname": "crocodilemeat",
+        "name": "Raw Crocodile Meat",
+        "description": "Raw Crocodile Meat. Eating it will damage your health, try cooking it first."
+    },
+    "-1796837031": {
+        "shortname": "crocodilemeat.spoiled",
+        "name": "Spoiled Crocodile Meat",
+        "description": "Spoiled Crocodile Meat. Consuming will damage your health."
+    },
     "-321733511": {
         "shortname": "crude.oil",
         "name": "Crude Oil",
@@ -2569,10 +3314,25 @@
         "name": "Tool Cupboard",
         "description": "Placing and authorising with the cupboard will make it so only you can build in a 50 meter radius of it. If you want your friends to build, they'll need to auth too. You should protect this."
     },
+    "-963819285": {
+        "shortname": "dart.incapacitate",
+        "name": "Incapacitate Dart",
+        "description": "A dart that slows your target and blocks their vision briefly."
+    },
+    "-594596146": {
+        "shortname": "dart.radiation",
+        "name": "Radiation Dart",
+        "description": "A dart that applies stackable radiation."
+    },
+    "-274709858": {
+        "shortname": "dart.wood",
+        "name": "Wood Dart",
+        "description": "A basic damage dart."
+    },
     "-1903165497": {
         "shortname": "deer.skull.mask",
         "name": "Bone Helmet",
-        "description": "A helmet made of bone."
+        "description": "A primitive helmet made from bone. Moderate protection from projectiles and melee damage."
     },
     "-78533081": {
         "shortname": "deermeat.burned",
@@ -2584,25 +3344,35 @@
         "name": "Cooked Deer Meat",
         "description": "Cooked Deer Meat. Eating it will restore some health, hunger, and thirst."
     },
+    "-2035449523": {
+        "shortname": "deermeat.spoiled",
+        "name": "Spoiled Deer Meat",
+        "description": "Spoiled Deer Meat. Consuming will damage your health."
+    },
     "-113413047": {
         "shortname": "diving.mask",
         "name": "Diving Mask",
-        "description": "A Diving Mask. Provides clear vision under water."
+        "description": "A diving mask that provides clear vision under water at the cost of reduced peripheral vision."
     },
     "-2022172587": {
         "shortname": "diving.tank",
         "name": "Diving Tank",
-        "description": "An oxygen tank that enables breathing under water for a period of time. Can be refilled at a workbench."
+        "description": "An oxygen tank that enables breathing under water for a period of time. Can be refilled at a workbench or repair bench."
     },
     "-1101924344": {
         "shortname": "diving.wetsuit",
         "name": "Wetsuit",
         "description": "A Wetsuit providing protection from frigid waters."
     },
+    "-451310088": {
+        "shortname": "documents",
+        "name": "Documents",
+        "description": "A stack of technical looking documents."
+    },
     "-1151332840": {
         "shortname": "door.double.hinged.bardoors",
         "name": "Wooden Frontier Bar Doors",
-        "description": "Hand-carved, rugged bar doors embody the spirit of the frontier. A must-have for any survivor."
+        "description": "A Cheap door to secure your base. Its vulnerability to fire and weak explosive resistance makes the door a temporary solution to securing your base. Due to its flaws you should look at upgrading to a higher tier door such as Sheet Metal.\n\nThe Wooden Door can take two kinds of locks the basic Key Lock and the Code Lock. To pick up the door, remove any locks and open, hold down the E (USE) key and select 'Pickup'."
     },
     "-1336109173": {
         "shortname": "door.double.hinged.wood",
@@ -2622,7 +3392,7 @@
     "-258574361": {
         "shortname": "draculacape",
         "name": "Dracula Cape",
-        "description": "A robustly thick outer garment providing ample protection to the wearer."
+        "description": "A Halloween themed replacement for the Vagabond Jacket which flows in the wind."
     },
     "-854270928": {
         "shortname": "dragondoorknocker",
@@ -2668,6 +3438,11 @@
         "shortname": "electric.button",
         "name": "Button",
         "description": "A simple electric button."
+    },
+    "-1510616686": {
+        "shortname": "electric.chandelier",
+        "name": "Chandelier",
+        "description": "A large adjustable electric chandelier. Very fancy."
     },
     "-216999575": {
         "shortname": "electric.counter",
@@ -2729,6 +3504,11 @@
         "name": "RF Broadcaster",
         "description": "An RF Broadcaster"
     },
+    "-948291630": {
+        "shortname": "electric.seismicsensor",
+        "name": "Seismic Sensor",
+        "description": "A small device that detects vibrations within a set range. Will output a different power value depending on the explosive type detected, ideal to know when your time has come."
+    },
     "-282113991": {
         "shortname": "electric.simplelight",
         "name": "Simple Light",
@@ -2738,6 +3518,16 @@
         "shortname": "electric.splitter",
         "name": "Splitter",
         "description": "Splits an electrical signal into 3 multiple signals. the amount passed through is equal to the input amount divided by the number of used output slots."
+    },
+    "-1258821205": {
+        "shortname": "electric.spotlight",
+        "name": "Spot Light",
+        "description": "A spotlight you can orient with a hammer."
+    },
+    "-2134097299": {
+        "shortname": "electric.spotlight.tripod",
+        "name": "Tripod Spot Light",
+        "description": "A spotlight you can orient with a hammer."
     },
     "-781014061": {
         "shortname": "electric.sprinkler",
@@ -2914,6 +3704,11 @@
         "name": "Fogger-3000",
         "description": "A Fog machine which runs on low grade fuel. Can be set to fill an area with a dense fog or triggered by motion."
     },
+    "-1647389398": {
+        "shortname": "frankensteinmask",
+        "name": "Frankenstein Mask",
+        "description": "Frankenstein halloween costume mask which provides decent protection."
+    },
     "-134959124": {
         "shortname": "frankensteins.monster.01.head",
         "name": "Light Frankenstein Head",
@@ -2988,6 +3783,16 @@
         "shortname": "fuse",
         "name": "Electric Fuse",
         "description": "An unreliable electric fuse. Will allow electrical passthrough for a period of time."
+    },
+    "-401905610": {
+        "shortname": "gates.external.high.adobe",
+        "name": "High External Adobe Gate",
+        "description": "A high stone gate, allowing access in and out of your compound."
+    },
+    "-1442339204": {
+        "shortname": "gates.external.high.legacy",
+        "name": "High External Legacy Gate",
+        "description": "A legacy themed wooden gate to keep the untamed wilderness away from your property, it's seen better days. Replaces the High External Wooden Wall."
     },
     "-691113464": {
         "shortname": "gates.external.high.stone",
@@ -3111,33 +3916,43 @@
     },
     "-1759188988": {
         "shortname": "habrepair",
-        "name": "Hab Repair",
-        "description": "Hab repair"
+        "name": "Hot Air Balloon",
+        "description": "A Hot Air Balloon."
+    },
+    "-1923843855": {
+        "shortname": "half.bamboo.shelves",
+        "name": "Half Height Bamboo Shelves",
+        "description": "Half height salvaged bamboo shelves for stacking"
     },
     "-888153050": {
         "shortname": "halloween.candy",
         "name": "Halloween Candy",
-        "description": "Some loose halloween candy Collect 10 to upgrade to a Small Loot Bat!"
+        "description": "Some loose halloween candy Collect 10 to upgrade to a Small Loot Bag!"
     },
     "-1785231475": {
         "shortname": "halloween.surgeonsuit",
         "name": "Surgeon Scrubs",
-        "description": "A Surgeon Suit"
+        "description": "A bloody surgeon outfit. Protects your entire body and provides good protection while giving off a creepy halloween vibe."
     },
     "-1506397857": {
         "shortname": "hammer.salvaged",
         "name": "Salvaged Hammer",
         "description": "A Hammer made from a bunch of other crap."
     },
+    "-839576748": {
+        "shortname": "handcuffs",
+        "name": "Handcuffs",
+        "description": "You're under arrest! Use on a surrendering or wounded player to keep them restrained. The wearer is blocked from using or holding items and can be pushed around."
+    },
     "-23994173": {
         "shortname": "hat.boonie",
         "name": "Boonie Hat",
-        "description": "A boonie hat."
+        "description": "A boonie hat, offering minor protection from damage and cold for your head."
     },
     "-1022661119": {
         "shortname": "hat.cap",
         "name": "Baseball Cap",
-        "description": "A baseball cap."
+        "description": "Simple hat for your head. Offers basic protection from damage and the cold."
     },
     "-22883916": {
         "shortname": "hat.dragonmask",
@@ -3154,6 +3969,16 @@
         "name": "Rabbit Mask",
         "description": "A Beautifully crafted Rabbit mask to celebrate the 2023 Lunar New Year"
     },
+    "-1314079879": {
+        "shortname": "hat.snakemask",
+        "name": "Snake mask",
+        "description": "A Beautifully crafted Snake mask to celebrate the 2025 Lunar New Year"
+    },
+    "-507248640": {
+        "shortname": "hat.wellipets",
+        "name": "Wellipets Hat",
+        "description": "A hat made of wellipets boots"
+    },
     "-1478212975": {
         "shortname": "hat.wolf",
         "name": "Wolf Headdress",
@@ -3164,6 +3989,11 @@
         "name": "Hatchet",
         "description": "A Hatchet, useful for chopping trees and dismembering corpses."
     },
+    "-902423513": {
+        "shortname": "hazmat.krieg",
+        "name": "Krieg Hazmat",
+        "description": "A Krieg Hazmat Suit, standard issue for those who never retreat."
+    },
     "-470439097": {
         "shortname": "hazmatsuit.arcticsuit",
         "name": "Arctic Suit",
@@ -3171,8 +4001,13 @@
     },
     "-797592358": {
         "shortname": "hazmatsuit.diver",
-        "name": "Abyss Divers Suit",
-        "description": "A divers suit found in the abyss, doubles as a reliable hazmat suit"
+        "name": "Abyss Pack",
+        "description": "A damaged deep-water survival suit was found in the abyss. Although it may no longer serve its original purpose, it functions reliably as a Hazmat suit. Owning this suit also grants access to the Abyss Pickaxe, Abyss Hatchet, Abyss Torch, and Abyss AR."
+    },
+    "-105415879": {
+        "shortname": "hazmatsuit.frontier",
+        "name": "Frontier Suit",
+        "description": "A Frontier suit"
     },
     "-560304835": {
         "shortname": "hazmatsuit.spacesuit",
@@ -3197,17 +4032,17 @@
     "-2123125470": {
         "shortname": "healingtea.advanced",
         "name": "Advanced Healing Tea",
-        "description": "A tea that restores health over time."
+        "description": "An advanced healing tea, provides hydration and heals you a moderate amount over time."
     },
     "-929092070": {
         "shortname": "healingtea",
         "name": "Basic Healing Tea",
-        "description": "A tea that restores health over time."
+        "description": "A basic healing tea, provides hydration and heals you a small amount over time."
     },
     "-1677315902": {
         "shortname": "healingtea.pure",
         "name": "Pure Healing Tea",
-        "description": "A tea that restores health over time."
+        "description": "A pure healing tea, provides hydration and heals you a large amount over time."
     },
     "-1102429027": {
         "shortname": "heavy.plate.jacket",
@@ -3239,6 +4074,11 @@
         "name": "Homing Missile Launcher",
         "description": "An active-guidance homing missile launcher. Once launched, the target must be tracked by the launcher until impact. Can be distracted by flares."
     },
+    "-1513203236": {
+        "shortname": "honeycomb",
+        "name": "Honeycomb",
+        "description": "Building blocks of a hive, taken from a natural beehive. Can be cooked in a furnace to guarantee honey, or extracted for honey and a small chance of a nucleus."
+    },
     "-1323101799": {
         "shortname": "horse.saddle.double",
         "name": "Double Horse Saddle",
@@ -3268,6 +4108,11 @@
         "shortname": "horsemeat.raw",
         "name": "Raw Horse Meat",
         "description": "Raw Horse Meat. Eating it will damage your health, try cooking it first."
+    },
+    "-724146494": {
+        "shortname": "horsemeat.spoiled",
+        "name": "Spoiled Horse Meat",
+        "description": "Spoiled Horse Meat. Consuming will damage your health."
     },
     "-1982036270": {
         "shortname": "hq.metal.ore",
@@ -3307,7 +4152,7 @@
     "-1163532624": {
         "shortname": "jacket",
         "name": "Jacket",
-        "description": "A rugged jacket."
+        "description": "A rugged jacket, will help keep you warm. High cold protection but incompatible with other chest attire."
     },
     "-48090175": {
         "shortname": "jacket.snow",
@@ -3323,6 +4168,11 @@
         "shortname": "jumpsuit.suit",
         "name": "Jumpsuit",
         "description": "A Jumpsuit"
+    },
+    "-874908751": {
+        "shortname": "jumpsuit.waterwellnpc",
+        "name": "Waterwell NPC Jumpsuit",
+        "description": "A green jumpsuit and gasmask worn by the waterwell NPC"
     },
     "-484206264": {
         "shortname": "keycard_blue",
@@ -3344,6 +4194,31 @@
         "name": "Skinning Knife",
         "description": "A sharp skinning knife. Extremely good at harvesting flesh and can produce trophies that can be mounted on Hunting Trophies."
     },
+    "-427072335": {
+        "shortname": "knightsarmour.helmet",
+        "name": "Knights armour helmet",
+        "description": "A medieval knights helmet. Made from scrap metal. Excellent craftmanship."
+    },
+    "-945708533": {
+        "shortname": "knightsarmour.skirt",
+        "name": "Knights armour skirt plates",
+        "description": "A well made set of knights plate that covers the hips and thighs. Made of scrap metal."
+    },
+    "-1770281406": {
+        "shortname": "krieg.chainsword",
+        "name": "Krieg chainsword",
+        "description": "A brutal tool of war, roaring to life with every swing."
+    },
+    "-420889602": {
+        "shortname": "krieg.shotgun",
+        "name": "Krieg Shotgun",
+        "description": "Heavy, reliable, and unforgiving. A weapon that never hesitates."
+    },
+    "-874650016": {
+        "shortname": "kriegbackpack",
+        "name": "Krieg Large Backpack",
+        "description": "Carry your essentials in a rugged military pack, built for endurance and practicality."
+    },
     "-316250604": {
         "shortname": "ladder.wooden.wall",
         "name": "Wooden Ladder",
@@ -3361,8 +4236,8 @@
     },
     "-73195037": {
         "shortname": "legacy bow",
-        "name": "Legacy bow",
-        "description": "Legacy Bow, useful for short to medium range combat and hunting."
+        "name": "Legacy Bow",
+        "description": "Hunting Bow, useful for short to medium range combat and hunting."
     },
     "-1310391395": {
         "shortname": "legacyfurnace",
@@ -3387,7 +4262,7 @@
     "-850982208": {
         "shortname": "lock.key",
         "name": "Key Lock",
-        "description": "Place on a door to avoid any unwelcome guests. To craft your key first place the lock on a door and hold E while looking at the Key lock and select 'Create Key', a key will now be added to your crafting queue.\n\nIf the key is lost, you cannot make another, so don't forget to make extras and put them in a safe place!"
+        "description": "Place on a door to prevent unwelcome guests. You can create a key to share with your friends, don't let it fall in the wrong hands!"
     },
     "-110921842": {
         "shortname": "locker",
@@ -3412,7 +4287,7 @@
     "-763071910": {
         "shortname": "lumberjack hoodie",
         "name": "Lumberjack Hoodie",
-        "description": "A Lumberjack Hoodie"
+        "description": "A lumberjack themed hoodie, earned by helping the Lumberjack. Offers the same protection as the standard hoodie."
     },
     "-399173933": {
         "shortname": "lumberjack.hatchet",
@@ -3427,7 +4302,7 @@
     "-2026042603": {
         "shortname": "mace.baseballbat",
         "name": "Baseball Bat",
-        "description": ""
+        "description": "A baseball bat wrapped in barbed wire"
     },
     "-1966748496": {
         "shortname": "mace",
@@ -3444,10 +4319,15 @@
         "name": "Mail Box",
         "description": "A Mailbox that accepts notes. Only you can access the mail due to a one way slit."
     },
+    "-1035206446": {
+        "shortname": "mannequin",
+        "name": "Clothing Mannequin",
+        "description": "Displays a set of clothing, quickly remove items off your player onto the Mannequin. Goes by Manny."
+    },
     "-2012470695": {
         "shortname": "mask.balaclava",
         "name": "Improvised Balaclava",
-        "description": "A home made balaclava."
+        "description": "A makeshift balaclava. Cost effective protection from the cold, but unremarkable at preventing melee and projectile damage."
     },
     "-702051347": {
         "shortname": "mask.bandana",
@@ -3457,12 +4337,22 @@
     "-1184406448": {
         "shortname": "maxhealthtea",
         "name": "Basic Max Health Tea",
-        "description": "A tea that increases your maximum health."
+        "description": "A basic health tea, provides hydration and temporarily boosts maximum health a small amount."
     },
     "-242084766": {
         "shortname": "meat.pork.cooked",
         "name": "Cooked Pork",
         "description": "Cooked pork, Eating it will restore some health, hunger, and thirst."
+    },
+    "-380502678": {
+        "shortname": "medieval.door.double.hinged.metal",
+        "name": "Medieval Sheet Metal Double Door",
+        "description": "Medium strength door, vulnerable to explosives."
+    },
+    "-1654401345": {
+        "shortname": "medieval.door.hinged.metal",
+        "name": "Medieval Sheet Metal Door",
+        "description": "Medium strength door, vulnerable to explosives."
     },
     "-583379016": {
         "shortname": "megaphone",
@@ -3494,6 +4384,16 @@
         "name": "Metal Spring",
         "description": "A metal spring. Used to provide motion or resistance in objects."
     },
+    "-1334255764": {
+        "shortname": "minicopter",
+        "name": "Minicopter",
+        "description": "Minicopter"
+    },
+    "-482348853": {
+        "shortname": "minicrossbow",
+        "name": "Mini Crossbow",
+        "description": "A very accurate ranged weapon with a rotating barrel."
+    },
     "-1130709577": {
         "shortname": "mining.pumpjack",
         "name": "Pump Jack",
@@ -3507,12 +4407,17 @@
     "-20045316": {
         "shortname": "mobilephone",
         "name": "Mobile Phone",
-        "description": "A mobile phone that lets you place calls from anywhere. Truly cutting edge Cobalt technology. Use [attack] to access the dialler."
+        "description": "A mobile phone that lets you place calls from anywhere. Truly cutting edge Cobalt technology. Use [attack] to access the dialer."
+    },
+    "-1417478274": {
+        "shortname": "motorbike",
+        "name": "Motorbike",
+        "description": "A motorbike."
     },
     "-2047081330": {
         "shortname": "movembermoustache",
         "name": "Movember Moustache",
-        "description": "A magnificent moustache for Movember"
+        "description": "A magnificent moustache (it acts as a hairy bandana) - all proceeds go to Movember, a charity promoting men's health awareness,"
     },
     "-1123473824": {
         "shortname": "multiplegrenadelauncher",
@@ -3534,10 +4439,20 @@
         "name": "Night Vision Goggles",
         "description": "Enables vision at nighttime by projecting and amplifying infrared light.The batteries can be recharged at a Lvl 2 workbench. Cannot be worn with a helmet."
     },
+    "-1811234677": {
+        "shortname": "nucleus",
+        "name": "Beehive Nucleus",
+        "description": "The heart of any hive, needed for raising bees. Produce honeycomb from happy bees to grow the nucleus and increase yields."
+    },
     "-282193997": {
         "shortname": "orangeidtag",
         "name": "Orange ID Tag",
         "description": "Orange ID Tag"
+    },
+    "-2133781216": {
+        "shortname": "oubreak_scientist",
+        "name": "Outbreak Scientist Suit",
+        "description": "A outbreak scientist suit"
     },
     "-733625651": {
         "shortname": "paddlingpool",
@@ -3547,7 +4462,7 @@
     "-1695367501": {
         "shortname": "pants.shorts",
         "name": "Shorts",
-        "description": "Trousers without the bottom of the legs."
+        "description": "Trusty pair of shorts, may provide a breeze in undesired places. Worse than their full length counterparts with only basic protection from damage and the elements."
     },
     "-1779183908": {
         "shortname": "paper",
@@ -3563,6 +4478,21 @@
         "shortname": "pickaxe",
         "name": "Pickaxe",
         "description": "A Pickaxe, useful for gathering ore from rocks."
+    },
+    "-1785248332": {
+        "shortname": "pie.fish",
+        "name": "Fish Pie",
+        "description": "Delightful fish pie. Provides a boost to hunger, health and hydration. Increases base comfort level for a short time."
+    },
+    "-1488408786": {
+        "shortname": "pie.pumpkin",
+        "name": "Pumpkin Pie",
+        "description": "Spooky pumpkin pie, provides a boost to health, hunger and hydration. Increases maximum health for a short time."
+    },
+    "-963820355": {
+        "shortname": "pie.survivors",
+        "name": "Survivor's Pie",
+        "description": "It's people. Survivor's pie is made out of people. Provides a boost to health, hunger and hydration. Increases yield when harvesting corpses for a short time."
     },
     "-1442496789": {
         "shortname": "pinata",
@@ -3589,10 +4519,20 @@
         "name": "Water Pistol",
         "description": "A small water gun that doesn't require pumping, but has a lower range and output."
     },
+    "-280812482": {
+        "shortname": "planter.triangle",
+        "name": "Triangle Planter Box",
+        "description": "A triangle planter with enough room to plant 4 seeds."
+    },
     "-804769727": {
         "shortname": "plantfiber",
         "name": "Plant Fiber",
         "description": "Fiber from dead plants. Can be composted."
+    },
+    "-430416124": {
+        "shortname": "plantpot.single",
+        "name": "Single Plant Pot",
+        "description": "A single plant pot."
     },
     "-1651220691": {
         "shortname": "pookie.bear",
@@ -3609,6 +4549,11 @@
         "name": "Powered Water Purifier",
         "description": "A device that converts salt water to fresh water while powered."
     },
+    "-892718768": {
+        "shortname": "prisonerhood",
+        "name": "Prisoner Hood",
+        "description": "A hood for prisoners, restricts vision."
+    },
     "-1673693549": {
         "shortname": "propanetank",
         "name": "Empty Propane Tank",
@@ -3618,6 +4563,11 @@
         "shortname": "pumpkin",
         "name": "Pumpkin",
         "description": "An edible vegetable that can also be worn as a hat. Eating it provides a small boost to health, hunger, and thirst."
+    },
+    "-1476814093": {
+        "shortname": "purewarmingtea",
+        "name": "Pure Warming Tea",
+        "description": "A pure warming tea that temporarily increases both your core and minimum temperature."
     },
     "-1386082991": {
         "shortname": "purpleidtag",
@@ -3631,18 +4581,18 @@
     },
     "-1729415579": {
         "shortname": "radiationresisttea.advanced",
-        "name": "Adv. Anti-Rad Tea",
-        "description": "A tea that reduces the amount of health lost due to radiation."
+        "name": "Advanced Anti-Rad Tea",
+        "description": "An advanced tea that provides some hydration and temporarily increases your resistance to radiation a moderate amount."
     },
     "-487356515": {
         "shortname": "radiationresisttea",
-        "name": "Anti-Rad Tea",
-        "description": "A tea that reduces the amount of health lost due to radiation."
+        "name": "Basic Anti-Rad Tea",
+        "description": "A basic tea that provides hydration and temporarily increases your resistance to radiation a small amount."
     },
     "-33009419": {
         "shortname": "radiationresisttea.pure",
         "name": "Pure Anti-Rad Tea",
-        "description": "A tea that reduces the amount of health lost due to radiation."
+        "description": "A pure tea that provides hydration and temporarily increases your resistance to radiation a large amount."
     },
     "-602717596": {
         "shortname": "reddogtags",
@@ -3659,6 +4609,11 @@
         "name": "Research Paper",
         "description": "Use this item in a Research Bench to create blueprints of items."
     },
+    "-92315244": {
+        "shortname": "revolver.hc",
+        "name": "High Caliber Revolver",
+        "description": "High Caliber Revolver"
+    },
     "-566907190": {
         "shortname": "rf_pager",
         "name": "RF Pager",
@@ -3671,7 +4626,7 @@
     },
     "-1335497659": {
         "shortname": "rifle.ak.ice",
-        "name": "Assault Rifle - ICE",
+        "name": "Ice Assault Rifle",
         "description": "Ice-covered high damage machine rifle."
     },
     "-778367295": {
@@ -3689,10 +4644,15 @@
         "name": "Semi-Automatic Rifle",
         "description": "A Semi Automatic Rifle."
     },
+    "-348232115": {
+        "shortname": "rifle.sks",
+        "name": "SKS",
+        "description": "A Military-Grade Semi Automatic Rifle."
+    },
     "-699558439": {
         "shortname": "roadsign.gloves",
-        "name": "Roadsign Gloves",
-        "description": "Gloves made out of metal offers a good amount of protection to the upper body."
+        "name": "Road Sign Gloves",
+        "description": "Gloves made out of metal, offer a good amount of protection to the upper body."
     },
     "-2002277461": {
         "shortname": "roadsign.jacket",
@@ -3702,7 +4662,7 @@
     "-1315992997": {
         "shortname": "rocket.launcher.dragon",
         "name": "Dragon Rocket Launcher",
-        "description": "Shoots rockets slightly farther than North Korea."
+        "description": "Unmatched craftsmanship meets devastating firepower."
     },
     "-1863063690": {
         "shortname": "rockingchair",
@@ -3748,6 +4708,16 @@
         "shortname": "rustige_egg_f",
         "name": "Rustigé Egg - White",
         "description": "A beautiful hand crafted gold and white egg, with a miniature underwater lab scene contained inside."
+    },
+    "-173268127": {
+        "shortname": "rustige_egg_g",
+        "name": "Rustigé Egg - Cerulean",
+        "description": "A beautiful hand crafted cerulean and gold egg, with a miniature cargo ship scene contained inside."
+    },
+    "-2110553371": {
+        "shortname": "salvaged.bamboo.shelves",
+        "name": "Bamboo Salvaged Shelves",
+        "description": "Bamboo shelves for item stacking"
     },
     "-1978999529": {
         "shortname": "salvaged.cleaver",
@@ -3811,8 +4781,13 @@
     },
     "-1884328185": {
         "shortname": "scraptransportheli.repair",
-        "name": "ScrapTransportHeliRepair",
-        "description": "ScrapTransportHeliRepair Dummy"
+        "name": "Scrap Transport Helicopter",
+        "description": null
+    },
+    "-374457631": {
+        "shortname": "sedan",
+        "name": "Sedan",
+        "description": "Sedan"
     },
     "-1776128552": {
         "shortname": "seed.green.berry",
@@ -3822,27 +4797,37 @@
     "-237809779": {
         "shortname": "seed.hemp",
         "name": "Hemp Seed",
-        "description": "Hemp seeds can be found when picking wild Hemp. These seeds can be planted in the ground and grown to collect additional cloth.\n\n\nPlanting these seeds in a planter, and then watering them with large quantities of water yields significantly more cloth and faster groth."
+        "description": "Hemp seeds can be found when picking wild Hemp. These seeds can be planted in the ground and grown to collect additional cloth.\n\n\nPlanting these seeds in a planter, and then watering them with large quantities of water yields significantly more cloth and faster growth."
     },
     "-2084071424": {
         "shortname": "seed.potato",
         "name": "Potato Seed",
-        "description": "These potato seeds can be planted in the ground and grown to collect additional food.\n\n\nPlanting these seeds in a planter, and then watering them with large quantities of water yields significantly more Corn and faster groth."
+        "description": "These potato seeds can be planted in the ground and grown to collect additional food.\n\n\nPlanting these seeds in a planter, and then watering them with large quantities of water yields significantly more potatoes and faster growth."
     },
     "-1511285251": {
         "shortname": "seed.pumpkin",
         "name": "Pumpkin Seed",
-        "description": "Pumpkin Seeds can be found when picking wild Pumpkin plants. These seeds can be planted in the ground and grown to collect additional food.\n\n\nPlanting these seeds in a planter, and then watering them with large quantities of water yields significantly more Pumpkins and faster groth."
+        "description": "Pumpkin Seeds can be found when picking wild Pumpkin plants. These seeds can be planted in the ground and grown to collect additional food.\n\n\nPlanting these seeds in a planter, and then watering them with large quantities of water yields significantly more pumpkins and faster growth."
+    },
+    "-1037472336": {
+        "shortname": "seed.rose",
+        "name": "Rose Seed",
+        "description": "Rose seeds can be found when picking wild Roses."
+    },
+    "-1790885730": {
+        "shortname": "seed.wheat",
+        "name": "Wheat Seed",
+        "description": "Wheat seeds, found when eating wheat or harvesting wild crops. Plant in the ground or a planter to grow more.  Seeds grown in good conditions will have higher yields and grow faster."
     },
     "-992286106": {
         "shortname": "seed.white.berry",
         "name": "White Berry Seed",
-        "description": "These white berry seeds can be planted in the ground and grown to collect additional food.\n\n\nPlanting these seeds in a planter, and then watering them with large quantities of water yields significantly more Corn and faster groth."
+        "description": "These white berry seeds can be planted in the ground and grown to collect additional food.\n\n\nPlanting these seeds in a planter, and then watering them with large quantities of water yields significantly more berries and faster growth."
     },
     "-520133715": {
         "shortname": "seed.yellow.berry",
         "name": "Yellow Berry Seed",
-        "description": "These yellow berry seeds can be planted in the ground and grown to collect additional food.\n\n\nPlanting these seeds in a planter, and then watering them with large quantities of water yields significantly more Corn and faster groth."
+        "description": "These yellow berry seeds can be planted in the ground and grown to collect additional food.\n\n\nPlanting these seeds in a planter, and then watering them with large quantities of water yields significantly more berries and faster growth."
     },
     "-1994909036": {
         "shortname": "sheetmetal",
@@ -3852,12 +4837,12 @@
     "-2025184684": {
         "shortname": "shirt.collared",
         "name": "Shirt",
-        "description": "A smart casual shirt"
+        "description": "A smart casual shirt. Might make you look more trustworthy. Moderate clothing for protection against damage and the elements."
     },
     "-1549739227": {
         "shortname": "shoes.boots",
         "name": "Boots",
-        "description": "Work boots."
+        "description": "Sturdy work boots to keep your toes safe, you'd feel nothing if you kicked a table leg. Strong protection against the cold and incoming damage."
     },
     "-765183617": {
         "shortname": "shotgun.double",
@@ -3898,6 +4883,11 @@
         "shortname": "sickle",
         "name": "Sickle",
         "description": "A very sharp curved cutting weapon. While its traditional role was to cut grass, this tool is also extremely versatile at cutting throats, perhaps trees, too."
+    },
+    "-1290278434": {
+        "shortname": "siegetower",
+        "name": "Siege Tower",
+        "description": "A rolling siege tower, providing cover and access to enemy bases. Can be locked with your own door. Can be towed by horses."
     },
     "-1647846966": {
         "shortname": "sign.hanging.ornate",
@@ -3944,6 +4934,16 @@
         "name": "Small Wooden Sign",
         "description": "A 1-meter by 0.5-meter wooden sign that you can write on."
     },
+    "-193519904": {
+        "shortname": "single.shallow.wall.shelves",
+        "name": "Single Shallow Wall Shelves",
+        "description": "Single Shallow Wall Shelves"
+    },
+    "-1056824343": {
+        "shortname": "skidoo",
+        "name": "Diver propulsion vehicle",
+        "description": "A personal underwater propulsion device"
+    },
     "-924959988": {
         "shortname": "skull.trophy.jar2",
         "name": "Skull Trophy",
@@ -3962,7 +4962,7 @@
     "-216116642": {
         "shortname": "skulldoorknocker",
         "name": "Skull Door Knocker",
-        "description": "A spooky skull door knocker"
+        "description": "A spooky heavy iron door knocker. Its haunted skull will produce flames when distrubed."
     },
     "-25740268": {
         "shortname": "skullspikes.candles",
@@ -3982,17 +4982,17 @@
     "-1770889433": {
         "shortname": "skylantern.skylantern.green",
         "name": "Sky Lantern - Green",
-        "description": ""
+        "description": "#skylantern.skylantern.green.desc"
     },
     "-1824770114": {
         "shortname": "skylantern.skylantern.orange",
         "name": "Sky Lantern - Orange",
-        "description": ""
+        "description": "#skylantern.skylantern.orange.desc"
     },
     "-1433390281": {
         "shortname": "skylantern.skylantern.red",
         "name": "Sky Lantern - Red",
-        "description": ""
+        "description": "#skylantern.skylantern.red.desc"
     },
     "-333406828": {
         "shortname": "sled",
@@ -4007,7 +5007,7 @@
     "-1754948969": {
         "shortname": "sleepingbag",
         "name": "Sleeping Bag",
-        "description": "A sleeping bag. Placing this will give you a location to respawn."
+        "description": "A sleeping bag. Placing this will give you or an assigned player a place to respawn, with a long cooldown."
     },
     "-1293296287": {
         "shortname": "small.oil.refinery",
@@ -4033,6 +5033,21 @@
         "shortname": "smg.thompson",
         "name": "Thompson",
         "description": "A medium damage machine gun."
+    },
+    "-170436364": {
+        "shortname": "snakemeat.cooked",
+        "name": "Cooked Snake Meat",
+        "description": "Delicious Snake Meat, Eating it will restore some health, hunger, and thirst."
+    },
+    "-2100458529": {
+        "shortname": "snakemeat",
+        "name": "Raw Snake Meat",
+        "description": "Raw Snake Meat. Eating it will damage your health, try cooking it first."
+    },
+    "-1616704051": {
+        "shortname": "snakemeat.spoiled",
+        "name": "Spoiled Snake Meat",
+        "description": "Spoiled Snake Meat. Consuming will damage your health."
     },
     "-363689972": {
         "shortname": "snowball",
@@ -4079,9 +5094,14 @@
         "name": "Wooden Floor Spikes",
         "description": "A set of spikes that will slow down and hurt anyone that walks over them."
     },
+    "-1850297170": {
+        "shortname": "spikes.trap",
+        "name": "Small Spike Trap",
+        "description": "A small improvised trap that injures and slows anyone who steps on it."
+    },
     "-1100422738": {
         "shortname": "spinner.wheel",
-        "name": "Spinning wheel",
+        "name": "Spinning Wheel",
         "description": "An interactive spinning wheel."
     },
     "-596876839": {
@@ -4092,7 +5112,7 @@
     "-1366326648": {
         "shortname": "spraycandecal",
         "name": "Spray Can Decal",
-        "description": ""
+        "description": null
     },
     "-369760990": {
         "shortname": "stash.small",
@@ -4148,6 +5168,11 @@
         "shortname": "sulfur.ore",
         "name": "Sulfur Ore",
         "description": "A rock containing sulfur. The sulfur can be extracted using a furnace."
+    },
+    "-611118083": {
+        "shortname": "sunflower",
+        "name": "Sunflower",
+        "description": "Very tall."
     },
     "-2103694546": {
         "shortname": "sunglasses02camo",
@@ -4222,12 +5247,12 @@
     "-561148628": {
         "shortname": "tugboat",
         "name": "Tugboat",
-        "description": ""
+        "description": null
     },
     "-1478445584": {
         "shortname": "tunalight",
         "name": "Tuna Can Lamp",
-        "description": "A Makeshift wall light."
+        "description": "A makeshift wall light. Still smells faintly of fish."
     },
     "-1569700847": {
         "shortname": "twitch.headset",
@@ -4238,6 +5263,11 @@
         "shortname": "twitchrivals2023desk",
         "name": "Twitch Rivals Desk",
         "description": "Twitch Rivals Desk"
+    },
+    "-739993590": {
+        "shortname": "twitchrivalsflag",
+        "name": "Twitch Rivals Flag",
+        "description": "A wearable flag for Twitch Rivals"
     },
     "-1683726934": {
         "shortname": "twowaymirror.window",
@@ -4299,6 +5329,11 @@
         "name": "Large Chassis",
         "description": "Four-socket vehicle chassis."
     },
+    "-870140677": {
+        "shortname": "venom.snake",
+        "name": "Snake Venom",
+        "description": "The venom of a snake. Used to create Incapacitate darts."
+    },
     "-1416322465": {
         "shortname": "walkietalkie",
         "name": "Walkie Talkie",
@@ -4308,6 +5343,11 @@
         "shortname": "wall.external.high.ice",
         "name": "High Ice Wall",
         "description": "A very high ice wall to protect your property."
+    },
+    "-1993883724": {
+        "shortname": "wall.external.high.legacy",
+        "name": "High External Legacy Wall",
+        "description": "A legacy themed wooden wall to keep the untamed wilderness away from your property, made with questionable carpentry. Replaces the High External Wooden Wall."
     },
     "-967648160": {
         "shortname": "wall.external.high.stone",
@@ -4333,6 +5373,16 @@
         "shortname": "wall.frame.garagedoor",
         "name": "Garage Door",
         "description": "A garage door that rolls up and down."
+    },
+    "-450890885": {
+        "shortname": "wall.frame.lunar2025_b",
+        "name": "Wall Divider Pack",
+        "description": "A Lunar New Year themed decorative wall divider with swirling inlay"
+    },
+    "-2016974826": {
+        "shortname": "wall.frame.lunar2025_c",
+        "name": "Wall Divider Pack",
+        "description": "A Lunar New Year themed decorative wall divider with floral inlay"
     },
     "-796583652": {
         "shortname": "wall.frame.shopfront",
@@ -4362,7 +5412,12 @@
     "-1614955425": {
         "shortname": "wall.window.glass.reinforced",
         "name": "Strengthened Glass Window",
-        "description": "Bulletproof glass insert"
+        "description": "Strengthened Glass Window"
+    },
+    "-551431036": {
+        "shortname": "wallpaper.flooring",
+        "name": "Wallpaper Flooring",
+        "description": null
     },
     "-1344017968": {
         "shortname": "wantedposter",
@@ -4373,6 +5428,11 @@
         "shortname": "wantedposter.wantedposter3",
         "name": "Wanted Poster 3",
         "description": "A poster that can display a given player's face as wanted."
+    },
+    "-1142222427": {
+        "shortname": "warmingtea",
+        "name": "Basic Warming Tea",
+        "description": "A basic warming tea that temporarily increases both your core and minimum temperature."
     },
     "-463122489": {
         "shortname": "watchtower.wood",
@@ -4407,12 +5467,17 @@
     "-119235651": {
         "shortname": "waterjug",
         "name": "Water Jug",
-        "description": "A large jerry can for water."
+        "description": "A large jerry can for all kinds of water. Holds up to 5000ml. Careful not to throw it all away!"
     },
     "-1284169891": {
         "shortname": "waterpump",
         "name": "Water Pump",
         "description": "Can be placed in a water source to collect that water while powered. Can be connected to other Water entities."
+    },
+    "-1767794021": {
+        "shortname": "weapon.mod.gascompressionovedrive",
+        "name": "Gas Compression Overdrive",
+        "description": "An internal weapon mod which compresses and directs gasses used for cycling the weapon to the barrel, effectively increasing projectile velocity and damage at the expense of cycle rate."
     },
     "-132516482": {
         "shortname": "weapon.mod.lasersight",
@@ -4422,11 +5487,16 @@
     "-1405508498": {
         "shortname": "weapon.mod.muzzleboost",
         "name": "Muzzle Boost",
-        "description": "Increases weapon fire rate by channeling gasses back into the weapon cycling it faster, at the cost of bullet velocity and accuracy."
+        "description": "Increases weapon fire rate by channeling gasses back into the weapon cycling it faster, at the cost of bullet accuracy."
+    },
+    "-781866273": {
+        "shortname": "weapon.mod.oilfiltersilencer",
+        "name": "Oil Filter Silencer",
+        "description": "Significantly reduces the sound of gunfire, and completely removes any visible muzzle flash. Fashioned out of an old oil filter, this won't last long."
     },
     "-1850571427": {
         "shortname": "weapon.mod.silencer",
-        "name": "Silencer",
+        "name": "Military Silencer",
         "description": "Significantly reduces the sound of gunfire, and completely removes any visible muzzle flash."
     },
     "-855748505": {
@@ -4434,10 +5504,20 @@
         "name": "Simple Handmade Sight",
         "description": "A poorly made sight, slightly better than iron sights."
     },
+    "-1659598760": {
+        "shortname": "weapon.mod.sodacansilencer",
+        "name": "Soda Can Silencer",
+        "description": "Significantly reduces the sound of gunfire, and completely removes any visible muzzle flash. Crudely made out of a soda can, this will only survive a few shots."
+    },
     "-1163943815": {
         "shortname": "weaponrack.light",
         "name": "Weapon Rack Light",
         "description": "A weapon rack light."
+    },
+    "-526026171": {
+        "shortname": "wicker.barrel",
+        "name": "Wicker Barrel",
+        "description": "Keep your things in this wicker barrel. Stores up to 48 items. Cannot be locked."
     },
     "-144417939": {
         "shortname": "wiretool",
@@ -4457,12 +5537,17 @@
     "-2094954543": {
         "shortname": "wood.armor.helmet",
         "name": "Wood Armor Helmet",
-        "description": "A shoddy helmet made from Wood and Cloth."
+        "description": "A shoddy helmet made from simple materials, provides some basic protection from melee and ranged attacks."
     },
     "-151838493": {
         "shortname": "wood",
         "name": "Wood",
         "description": "Wood. Collected from trees and used in many crafting recipes. It's also needed to cook in camp-fires."
+    },
+    "-459159118": {
+        "shortname": "woodarmor.gloves",
+        "name": "Wood Armor Gloves",
+        "description": "Gloves made out of wood and leather, offers some protection to the upper body."
     },
     "-635951327": {
         "shortname": "woodframe.large",
@@ -4482,22 +5567,22 @@
     "-1497205569": {
         "shortname": "woodmirror.small",
         "name": "Wood Mirror Small",
-        "description": "A small wooden mirror"
+        "description": "A small wooden frame"
     },
     "-541206665": {
         "shortname": "woodtea.advanced",
         "name": "Advanced Wood Tea",
-        "description": "A tea that increases the amount of wood you receive from trees."
+        "description": "An advanced wood tea, temporarily increases the yield from cutting trees a moderate amount."
     },
     "-649128577": {
         "shortname": "woodtea",
         "name": "Basic Wood Tea",
-        "description": "A tea that increases the amount of wood you receive from trees."
+        "description": "A basic wood tea, temporarily increases the yield from cutting trees a small amount."
     },
     "-557539629": {
         "shortname": "woodtea.pure",
         "name": "Pure Wood Tea",
-        "description": "A tea that increases the amount of wood you receive from trees."
+        "description": "A pure wood tea, temporarily increases the yield from cutting trees a large amount."
     },
     "-41896755": {
         "shortname": "workbench2",
@@ -4547,7 +5632,7 @@
     "-151387974": {
         "shortname": "xmas.lightstring.advanced",
         "name": "Deluxe Christmas Lights",
-        "description": "Colored, Animated, Powered Lights. Requires 5 electricity. Click to start placement, right click to end. Each unit is 0.5m long."
+        "description": "Colored, animated, powered Lights that can be deployed point by point to light up your base."
     },
     "-1622660759": {
         "shortname": "xmas.present.large",
